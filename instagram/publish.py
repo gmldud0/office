@@ -203,13 +203,14 @@ def check() -> None:
     except SystemExit as e:
         print("게시 한도 확인 실패:", e)
     try:
-        me = call("GET", f"{GRAPH}/{uid}", {"fields": "username,media_count,followers_count,account_type", "access_token": tok})
+        me = call("GET", f"{GRAPH}/{uid}", {"fields": "username,media_count,followers_count", "access_token": tok})
         print("계정 정보:", json.dumps(me, ensure_ascii=False))
     except SystemExit as e:
         print("계정 정보 확인 실패:", e)
     try:
-        md = call("GET", f"{GRAPH}/{uid}/media", {"fields": "id,timestamp,media_type", "limit": "10", "access_token": tok})
-        print("최근 게시물:", json.dumps(md, ensure_ascii=False))
+        md = call("GET", f"{GRAPH}/{uid}/media", {"fields": "id,timestamp,media_type,permalink,caption", "limit": "6", "access_token": tok})
+        for m in md.get("data", []):
+            print("최근 게시물:", m.get("timestamp"), m.get("media_type"), m.get("permalink"), (m.get("caption") or "").split("\n")[0][:40])
     except SystemExit as e:
         print("최근 게시물 확인 실패:", e)
 
