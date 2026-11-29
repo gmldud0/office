@@ -14,6 +14,7 @@
   GRAPH_BASE       API 주소 (기본: IG_USER_ID가 있으면 https://graph.facebook.com/v23.0,
                    없으면 https://graph.instagram.com/v23.0)
 """
+import calendar
 import json
 import os
 import shutil
@@ -102,6 +103,25 @@ def wait_ready(container_id: str, tok: str, tries: int = 18) -> None:
     sys.exit(f"이미지 처리가 너무 오래 걸려요 ({container_id}).")
 
 
+def already_up(uid: str, tok: str, caption: str, within_min: int | None = None) -> dict | None:
+    """최근 게시물 중 캡션 첫 줄이 같은 것이 있으면 돌려준다 (중복 게시 방지).
+    인스타가 '차단' 오류를 돌려주면서도 실제로는 게시물을 올리는 경우가 있어서 꼭 확인한다."""
+    first = caption.strip().splitlines()[0].strip()
+    try:
+        md = call("GET", f"{GRAPH}/{uid}/media", {"fields": "id,timestamp,permalink,caption", "limit": "15", "access_token": tok})
+    except SystemExit:
+        return None
+    for m in md.get("data", []):
+        if (m.get("caption") or "").strip().splitlines()[:1] != [first]:
+            continue
+        if within_min is not None:
+            t = calendar.timegm(time.strptime(m["timestamp"][:19], "%Y-%m-%dT%H:%M:%S"))
+            if time.time() - t > within_min * 60:
+                continue
+        return m
+    return None
+
+
 def publish() -> None:
     post_dir = next_post()
     if not post_dir:
@@ -129,6 +149,13 @@ def publish() -> None:
     uid, username = account(tok)
     print(f"계정: @{username}")
 
+    dup = already_up(uid, tok, caption)
+    if dup:
+        print(f"이미 올라가 있는 게시물이에요 ({dup['permalink']}). 다시 올리지 않고 기록만 옮깁니다.")
+        post["published"] = {"media_id": dup["id"], "at": dup["timestamp"], "note": "already_up"}
+        finish(post_dir, post)
+        return
+
     if len(urls) == 1:
         cid = call("POST", f"{GRAPH}/{uid}/media", {"image_url": urls[0], "caption": caption, "access_token": tok})["id"]
     else:
@@ -143,7 +170,16 @@ def publish() -> None:
             "media_type": "CAROUSEL", "children": ",".join(children), "caption": caption, "access_token": tok,
         })["id"]
     wait_ready(cid, tok)
-    media_id = call("POST", f"{GRAPH}/{uid}/media_publish", {"creation_id": cid, "access_token": tok})["id"]
+    try:
+        media_id = call("POST", f"{GRAPH}/{uid}/media_publish", {"creation_id": cid, "access_token": tok})["id"]
+    except SystemExit as e:
+        # '행동이 차단되었습니다'(2207051) 오류가 나도 실제로는 올라간 적이 있다 → 확인하고 판단
+        time.sleep(20)
+        m = already_up(uid, tok, caption, within_min=20)
+        if not m:
+            raise
+        print(f"⚠️ 인스타가 오류를 돌려줬지만 실제로는 올라갔어요: {m['permalink']}\n   (오류 내용: {str(e)[:200]})")
+        media_id = m["id"]
     print(f"✓ 게시 완료 (media id {media_id})")
     post["published"] = {"media_id": media_id, "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
 
@@ -166,6 +202,10 @@ def publish() -> None:
             print(f"⚠️ 릴스는 실패했어요 (카드 게시물은 올라갔어요): {e}")
             post["published"]["reel_error"] = str(e)[:300]
 
+    finish(post_dir, post)
+
+
+def finish(post_dir: Path, post: dict) -> None:
     POSTED.mkdir(exist_ok=True)
     (post_dir / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     dest = POSTED / post_dir.name

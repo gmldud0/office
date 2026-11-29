@@ -86,5 +86,15 @@
     "name": "Yozmbom",
     "topic": "2030 생활 꿀팁",
     "cta": "팔로우하면 매일 2개씩 받아 봐요"
+  },
+  "published": {
+    "media_id": "18018502088960891",
+    "at": "2026-11-26T15:36:53Z",
+    "note": "API가 차단 오류를 냈지만 실제로는 올라감"
+  },
+  "duplicate": {
+    "media_id": "18187067818426048",
+    "permalink": "https://www.instagram.com/p/DgO7oiDjt45/",
+    "note": "재시도로 생긴 중복 — 앱에서 정리 필요"
   }
 }
