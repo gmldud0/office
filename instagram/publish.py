@@ -195,6 +195,23 @@ def check() -> None:
     print(f"✓ 토큰 정상: @{username} (id {uid})")
     n = len([p for p in QUEUE.iterdir() if p.is_dir()]) if QUEUE.exists() else 0
     print(f"대기열: {n}개")
+    # 게시하지 않고 상태만 보는 진단 (읽기 전용 호출)
+    tok = token()
+    try:
+        lim = call("GET", f"{GRAPH}/{uid}/content_publishing_limit", {"fields": "config,quota_usage", "access_token": tok})
+        print("게시 한도:", json.dumps(lim, ensure_ascii=False))
+    except SystemExit as e:
+        print("게시 한도 확인 실패:", e)
+    try:
+        me = call("GET", f"{GRAPH}/{uid}", {"fields": "username,media_count,followers_count,account_type", "access_token": tok})
+        print("계정 정보:", json.dumps(me, ensure_ascii=False))
+    except SystemExit as e:
+        print("계정 정보 확인 실패:", e)
+    try:
+        md = call("GET", f"{GRAPH}/{uid}/media", {"fields": "id,timestamp,media_type", "limit": "10", "access_token": tok})
+        print("최근 게시물:", json.dumps(md, ensure_ascii=False))
+    except SystemExit as e:
+        print("최근 게시물 확인 실패:", e)
 
 
 def delete() -> None:
