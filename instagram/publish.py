@@ -82,6 +82,9 @@ def next_post() -> Path | None:
     if os.environ.get("FORCE_NEXT") == "1":
         return posts[0] if posts else None
     t = now_kst()
+    if t.tm_hour not in (11, 12, 18, 19):  # 늦게 도착한 예약 실행이 새벽에 올리지 않게
+        print(f"지금은 게시 시간대(11~12시, 18~19시)가 아니라 건너뜁니다 (한국 {t.tm_hour}시).")
+        return None
     slot = "1" if t.tm_hour < 15 else "2"
     prefix = f"{time.strftime('%Y-%m-%d', t)}-{slot}-"
     matches = [p for p in posts if p.name.startswith(prefix)]
