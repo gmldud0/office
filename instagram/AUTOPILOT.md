@@ -78,6 +78,14 @@ git fetch origin claude/bureau-des-agents-setup-dngl1h && git checkout claude/bu
 - **실제 사진**(2026-11-27부터 사용): `tools/photos.py search "영어 검색어"` → 후보 모아보기를 **눈으로 보고** 주제가 한눈에 보이는 사진만 `get`. CC0·공개 도메인·CC BY만, CC BY는 `credit` + 캡션 끝 출처. 로고·얼굴이 크게 나온 사진 금지. 맞는 사진이 없으면 이모지 표지로.
 - 공감형("○○들이 스스로 하는 흔한 착각", "○○ 특징")과 정보형을 섞는다. 공감 카드 2~4장 + 꿀팁 모눈 카드 + 마지막 장.
 
+## 4-2. 디자인 v3 시험 (2026-12-01 ~ 12-03, 사용자 결정)
+- 이번 주 공통 주제: **연말 준비 주간**. 오전·오후 성격과 디자인을 나눈다.
+  - 오전(-1-): 바로 써먹는 실용 정보(돈·일, 체크리스트·복붙 템플릿) → 게시물에 `"design": "phone"` (📱 휴대폰 화면)
+  - 오후(-2-): 생활·감성(자취·계절·나 관리) → `"design": "polaroid"` (📸 폴라로이드 & 메모)
+- 계획: 12/1 오전 사라지는 포인트·마일리지·기프티콘 / 오후 연말 회고 질문 5개, 12/2 오전 올해 한 일 한 장 정리(AI 프롬프트) / 오후 자취방 연말 대청소 순서, 12/3 오전 새해 전 구독 서비스 정리 / 오후 겨울 저녁 10분 스트레칭
+- 슬라이드 형식은 v2와 같다(cover/list/end). phone 전용: cover의 `notis`(알림 3개 이하, 지어낸 숫자 금지), `date`; list의 `check: true`와 `done: [번호]`(체크리스트), 항목은 "제목 — 설명". polaroid: list 항목은 포스트잇(3개 이하 권장), cover `sub`·`kicker`(포스트잇).
+- 도구: `tools/design-v3.mjs` (render.mjs가 post.design을 보고 고른다). 12/4부터는 사용자 결과 확인 후 정한다.
+
 ## 5. 카드 만들기와 확인
 ```bash
 cd instagram/tools && node render.mjs ../content/YYYY-MM-DD.json   # queue/ 에 JPEG 생성, 디자인은 날짜로 자동 선택(3일마다 바뀜)
