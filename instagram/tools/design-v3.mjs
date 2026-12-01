@@ -202,7 +202,7 @@ function polaShot(s, i, total, brand, here) {
    <div style="position:absolute;left:560px;top:600px;display:flex;flex-direction:column;gap:56px;z-index:3">${notes}</div>
    ${doodle.arrow(500, 1060, 150, 200)}
    ${sticker(['✨', '💛', '👍', '🌟'][i % 4], 900, 1170, 90, 10)}
-   <div style="position:absolute;left:600px;top:1200px;font:44px/1.2 Pen;color:#c0392b;transform:rotate(-2deg)">↖ 이런 느낌!<br><span style="font-size:30px">(예시 그림)</span></div>
+   <div style="position:absolute;left:600px;top:1200px;font:44px/1.2 Pen;color:#c0392b;transform:rotate(-2deg)">↖ 이런 느낌!<br><span style="font-size:30px">(${/wallpapers\/ai/.test(s.shot) ? 'AI로 만든 결과' : '예시 그림'})</span></div>
    ${s.note ? `<div style="position:absolute;left:60px;right:60px;bottom:30px;font:500 24px/1.4 Noto;color:#3a2a1a">※ ${esc(s.note)}</div>` : ''}`;
 }
 
