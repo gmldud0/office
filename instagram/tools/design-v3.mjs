@@ -130,6 +130,30 @@ const tape = (x, y, r, w = 190) => `<div style="position:absolute;left:${x}px;to
 const polaTop = (brand) => `<div style="position:absolute;left:48px;top:40px;font:700 28px Noto;color:#3a2a1a;letter-spacing:2px">${esc(String(brand.name).toLowerCase())} · 생활 메모</div>`;
 const polaPage = (i, total) => `<div style="position:absolute;right:52px;top:40px;font:44px Pen;color:#3a2a1a">${i + 1} / ${total}</div>`;
 const HL = '#ffd23f';
+// ── 꾸밈 요소 (2026-12-01 사용자: "폴라로이드가 밋밋함") ──
+const TAPES = [
+  'repeating-linear-gradient(45deg,rgba(255,170,190,.85) 0 12px,rgba(255,235,240,.85) 12px 24px)',
+  'repeating-linear-gradient(90deg,rgba(140,200,255,.85) 0 10px,rgba(235,246,255,.85) 10px 20px)',
+  'radial-gradient(rgba(255,255,255,.9) 3px,transparent 3.5px) 0 0/16px 16px, rgba(170,225,190,.88)',
+  'rgba(255,240,180,.85)',
+];
+const ptape = (x, y, r, w = 190, k = 0) => `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;height:50px;background:${TAPES[k % TAPES.length]};transform:rotate(${r}deg);box-shadow:0 2px 4px rgba(0,0,0,.12);z-index:6;opacity:.95"></div>`;
+// 흰 테두리 스티커
+const outline = 'drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff) drop-shadow(0 8px 10px rgba(60,35,10,.35))';
+const sticker = (e, x, y, size, r = 0) => `<div class="emo" style="position:absolute;left:${x}px;top:${y}px;font-size:${size}px;transform:rotate(${r}deg);filter:${outline};z-index:7">${e}</div>`;
+// 손그림 낙서 (SVG)
+const ink = '#3a2a1a';
+const doodle = {
+  star: (x, y, s = 70, c = ink, r = 0) => `<svg style="position:absolute;left:${x}px;top:${y}px;transform:rotate(${r}deg);z-index:5" width="${s}" height="${s}" viewBox="0 0 100 100"><path d="M50 6 L61 38 L95 39 L68 59 L78 92 L50 72 L22 92 L32 59 L5 39 L39 38 Z" fill="none" stroke="${c}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></svg>`,
+  arrow: (x, y, w = 200, r = 0, c = ink) => `<svg style="position:absolute;left:${x}px;top:${y}px;transform:rotate(${r}deg);z-index:5" width="${w}" height="${w * 0.6}" viewBox="0 0 200 120"><path d="M8 20 C 60 110, 130 110, 180 60" fill="none" stroke="${c}" stroke-width="6" stroke-linecap="round"/><path d="M150 52 L182 58 L170 88" fill="none" stroke="${c}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  squiggle: (x, y, w = 300, c = '#c0392b') => `<svg style="position:absolute;left:${x}px;top:${y}px;z-index:5" width="${w}" height="30" viewBox="0 0 300 30"><path d="M4 18 Q 30 2, 55 16 T 105 16 T 155 16 T 205 16 T 255 16 T 296 14" fill="none" stroke="${c}" stroke-width="6" stroke-linecap="round"/></svg>`,
+  heart: (x, y, s = 80, c = '#e0567a', r = 0) => `<svg style="position:absolute;left:${x}px;top:${y}px;transform:rotate(${r}deg);z-index:5" width="${s}" height="${s}" viewBox="0 0 100 100"><path d="M50 86 C 10 60, 4 30, 26 18 C 40 10, 50 22, 50 30 C 50 22, 60 10, 74 18 C 96 30, 90 60, 50 86 Z" fill="none" stroke="${c}" stroke-width="6" stroke-linejoin="round"/></svg>`,
+  ring: (x, y, s = 260) => `<div style="position:absolute;left:${x}px;top:${y}px;width:${s}px;height:${s}px;border-radius:50%;border:14px solid rgba(110,70,30,.13);box-shadow:inset 0 0 0 6px rgba(110,70,30,.06);z-index:1"></div>`,
+};
+const emojisIn = (t) => [...String(t ?? '').matchAll(/\p{Extended_Pictographic}/gu)].map((m) => m[0]);
+// 작은 폴라로이드 (사진이 있으면 사진, 없으면 큰 이모지)
+const miniPola = (x, y, r, pic, cap, w = 300) => `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;padding:16px 16px 0;background:#fdfcf8;transform:rotate(${r}deg);box-shadow:0 16px 24px rgba(60,35,10,.32);z-index:4">
+  ${pic}<div style="height:74px;display:flex;align-items:center;justify-content:center;font:42px Pen;color:#333">${esc(cap ?? '')}</div></div>`;
 
 function polaCover(s, i, total, brand, here) {
   const pic = s.src
@@ -144,29 +168,47 @@ function polaCover(s, i, total, brand, here) {
        <div style="font:${tsize}px/1.05 Pen;color:#1b1b1b">${rich(lines.join(' '), HL)}</div>
        ${s.sub ? `<div style="font:56px/1.1 Pen;color:#c0392b;margin-top:14px">— ${esc(s.sub)}</div>` : ''}
      </div></div>
-   ${tape(440, 112, -4)}
+   ${ptape(440, 112, -4, 200, i)}
+   ${doodle.ring(-60, 1040)}
+   ${sticker((Array.isArray(s.emoji) && s.emoji[1]) || '✨', 70, 1090, 110, -12)}
+   ${sticker((Array.isArray(s.emoji) && s.emoji[2]) || '⭐', 880, 1150, 90, 10)}
+   ${doodle.star(930, 560, 80, '#c0392b', 12)}
+   ${doodle.arrow(760, 1030, 190, 160)}
    ${s.kicker ? `<div style="position:absolute;right:40px;top:230px;width:310px;min-height:230px;padding:26px;background:#ffe76b;transform:rotate(6deg);box-shadow:0 14px 20px rgba(60,35,10,.3);display:flex;align-items:center;justify-content:center;text-align:center;font:${fit(s.kicker, 62, 560)}px/1.08 Pen;color:#222;z-index:4">${esc(s.kicker).replace(/\n/g, '<br>')}</div>` : ''}
    ${s.credit ? `<div style="position:absolute;left:60px;bottom:30px;font:500 20px Noto;color:#3a2a1a">${esc(s.credit)}</div>` : ''}`;
 }
 
-function polaList(s, i, total, brand) {
+function polaList(s, i, total, brand, here) {
   const items = s.items ?? [];
   const tsize = fit(s.title, 100, 900);
   const notes = items.map((t, k) => {
     const plus = /^➕/.test(t); const txt = String(t).replace(/^➕\s*/, '');
     const rot = [-2, 2.5, -1.2, 1.8][k % 4];
-    return `<div style="align-self:${k % 2 ? 'flex-end' : 'flex-start'};width:640px;padding:24px 34px;background:${NOTE[(k + i) % 4]};transform:rotate(${rot}deg);box-shadow:0 12px 18px rgba(60,35,10,.26)">
-      <div style="font:58px/1.12 Pen;color:#1f1a15">${plus ? '➕ ' : ''}${rich(txt, HL)}</div></div>`;
+    return `<div style="position:relative;margin-left:${k % 2 ? 40 : 0}px;width:600px;padding:26px 34px;background:${NOTE[(k + i) % 4]};transform:rotate(${rot}deg);box-shadow:0 12px 18px rgba(60,35,10,.26)">
+      ${k === 0 ? ptape(220, -26, -3, 150, i + 1) : ''}
+      <div style="font:${items.length <= 3 ? 64 : 56}px/1.12 Pen;color:#1f1a15">${plus ? '➕ ' : '✔ '}${rich(txt, HL)}</div></div>`;
   }).join('');
-  return `<style>body{${kraft}}</style>${polaTop(brand)}${polaPage(i, total)}
+  const em = emojisIn(s.title)[0] || (Array.isArray(s.emoji) ? s.emoji[0] : s.emoji) || ['📝', '💡', '✏️', '📌'][i % 4];
+  const pic = s.src
+    ? `<div style="height:268px;background:url(${srcUrl(here, s.src)}) center/cover"></div>`
+    : `<div style="height:268px;background:#f1ebe0;display:flex;align-items:center;justify-content:center"><span class="emo" style="font-size:170px">${em}</span></div>`;
+  const notesTop = s.body ? (s.num ? 720 : 660) : (s.num ? 400 : 330);
+  const deco = `${doodle.ring(820, -90, 300)}${doodle.ring(-110, 1110, 280)}
+   ${miniPola(740, Math.min(notesTop + 40, 900), 6, pic, s.num || '오늘의 메모', 290)}
+   ${ptape(830, Math.min(notesTop + 40, 900) - 24, 8, 120, i + 2)}
+   ${doodle.star(950, Math.min(notesTop + 40, 900) + 400, 70, '#c0392b', -8)}
+   ${sticker(['✨', '💛', '👍', '🌟'][i % 4], 760, Math.min(notesTop + 40, 900) + 420, 90, -10)}
+   ${s.body ? sticker('📎', 80, (s.num ? 330 : 270), 90, -20) : ''}
+   ${doodle.squiggle(60, s.num ? 330 : 250, 340)}`;
+  return `<style>body{${kraft}}</style>${polaTop(brand)}${polaPage(i, total)}${deco}
    <div style="position:absolute;left:60px;right:60px;top:110px">
      ${s.num ? `<div style="display:inline-block;font:54px DoHyeon;color:#fff;background:#3a2a1a;padding:6px 22px;transform:rotate(-2deg)">${esc(s.num)}</div>` : ''}
      <div style="font:${tsize}px/1.08 Pen;color:#1b1b1b;margin-top:14px">${rich(s.title, HL)}</div>
    </div>
-   ${s.body ? `<div style="position:absolute;left:70px;right:70px;top:${s.num ? 360 : 300}px;padding:34px 40px;background:#fdfcf8;transform:rotate(-.8deg);box-shadow:0 14px 22px rgba(60,35,10,.25);
+   ${s.body ? `<div style="position:absolute;left:70px;right:70px;top:${s.num ? 360 : 300}px;padding:34px 40px;background:#fdfcf8;transform:rotate(-.8deg);z-index:3;box-shadow:0 14px 22px rgba(60,35,10,.25);
       background-image:repeating-linear-gradient(transparent 0 66px,#cfe0f2 66px 68px);font:500 36px/68px Noto;color:#2b2118">${rich(s.body, HL, '#1b1b1b')}</div>
-      ${tape(450, s.num ? 335 : 275, 3, 160)}` : ''}
-   <div style="position:absolute;left:70px;right:70px;top:${s.body ? (s.num ? 720 : 660) : (s.num ? 400 : 330)}px;display:flex;flex-direction:column;gap:46px">${notes}</div>
+      ${ptape(450, s.num ? 335 : 275, 3, 160, i)}` : ''}
+   <div style="position:absolute;left:70px;width:680px;top:${notesTop}px;display:flex;flex-direction:column;gap:${items.length <= 3 ? 72 : 44}px;z-index:3">${notes}</div>
    ${s.note ? `<div style="position:absolute;left:60px;right:60px;bottom:40px;font:500 24px/1.4 Noto;color:#3a2a1a">※ ${esc(s.note)}</div>` : ''}`;
 }
 
@@ -178,7 +220,12 @@ function polaEnd(s, i, total, brand) {
      <div style="font:${fit(s.title, 100, 700)}px/1.15 Pen;color:#1b1b1b">${rich(s.title, HL)}</div>
      ${s.sub ? `<div style="font:58px/1.35 Pen;color:#444;margin-top:34px">${rich(s.sub, HL)}</div>` : ''}
      ${s.ask ? `<div style="font:58px/1.35 Pen;color:#c0392b;margin-top:26px">Q. ${rich(s.ask, HL)}</div>` : ''}
-   </div>${tape(440, 114, -3)}
+   </div>${ptape(440, 114, -3, 200, i)}
+   ${sticker('💌', 820, 860, 120, 12)}
+   ${sticker('🌟', 860, 160, 80, -8)}
+   ${doodle.heart(170, 740, 110, '#e0567a', -10)}
+   ${doodle.star(340, 780, 70, '#c0392b', 15)}
+   ${doodle.arrow(560, 880, 200, 20)}
    <div style="position:absolute;left:120px;bottom:120px;display:flex;gap:28px">
      ${['📌 저장', '📤 공유', '➕ 팔로우'].map((t, k) => `<div style="padding:22px 34px;background:${NOTE[k]};transform:rotate(${[-3, 2, -1][k]}deg);box-shadow:0 10px 16px rgba(60,35,10,.25);font:52px Pen;color:#222">${t}</div>`).join('')}
    </div>
