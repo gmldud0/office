@@ -157,16 +157,16 @@ const miniPola = (x, y, r, pic, cap, w = 300) => `<div style="position:absolute;
 
 function polaCover(s, i, total, brand, here) {
   const pic = s.src
-    ? `<div style="height:640px;background:url(${srcUrl(here, s.src)}) center/cover"></div>`
-    : `<div style="height:640px;background:#f1ebe0;display:flex;align-items:center;justify-content:center"><span class="emo" style="font-size:380px">${emojiOf(s)}</span></div>`;
+    ? `<div style="height:600px;background:url(${srcUrl(here, s.src)}) center/cover"></div>`
+    : `<div style="height:600px;background:#f1ebe0;display:flex;align-items:center;justify-content:center"><span class="emo" style="font-size:380px">${emojiOf(s)}</span></div>`;
   const lines = String(s.title).split('\n');
-  const tsize = fit(lines.join(' '), 118, 760);
+  const tsize = fit(s.title, 130, 740);
   return `<style>body{${kraft}}</style>${polaTop(brand)}
    <div style="position:absolute;left:110px;top:140px;width:860px;padding:34px 34px 0;background:#fdfcf8;transform:rotate(-2.2deg);box-shadow:0 26px 40px rgba(60,35,10,.35)">
      ${pic}
-     <div style="height:300px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center">
-       <div style="font:${tsize}px/1.05 Pen;color:#1b1b1b">${rich(lines.join(' '), HL)}</div>
-       ${s.sub ? `<div style="font:56px/1.1 Pen;color:#c0392b;margin-top:14px">— ${esc(s.sub)}</div>` : ''}
+     <div style="height:330px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center">
+       <div style="font:${tsize}px/1.02 Pen;color:#1b1b1b">${rich(s.title, HL)}</div>
+       ${s.sub ? `<div style="font:52px/1.1 Pen;color:#c0392b;margin-top:8px">— ${esc(s.sub)}</div>` : ''}
      </div></div>
    ${ptape(440, 112, -4, 200, i)}
    ${doodle.ring(-60, 1040)}
