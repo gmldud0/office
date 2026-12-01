@@ -178,7 +178,36 @@ function polaCover(s, i, total, brand, here) {
    ${s.credit ? `<div style="position:absolute;left:60px;bottom:30px;font:500 20px Noto;color:#3a2a1a">${esc(s.credit)}</div>` : ''}`;
 }
 
+function polaShot(s, i, total, brand, here) {
+  // 예시 화면이 있는 장: 위에 제목·프롬프트, 아래 왼쪽 휴대폰 화면, 오른쪽 포스트잇
+  const items = s.items ?? [];
+  const notes = items.map((t, k) => {
+    const plus = /^➕/.test(t); const txt = String(t).replace(/^➕\s*/, '');
+    return `<div style="position:relative;width:440px;padding:24px 30px;background:${NOTE[(k + i) % 4]};transform:rotate(${[-2, 2.5, -1.2][k % 3]}deg);box-shadow:0 12px 18px rgba(60,35,10,.26)">
+      ${k === 0 ? ptape(150, -24, -3, 130, i + 1) : ''}<div style="font:50px/1.12 Pen;color:#1f1a15">${plus ? '➕ ' : '✔ '}${rich(txt, HL)}</div></div>`;
+  }).join('');
+  return `<style>body{${kraft}}</style>${polaTop(brand)}${polaPage(i, total)}${doodle.ring(820, -90, 300)}
+   <div style="position:absolute;left:60px;right:60px;top:100px">
+     ${s.num ? `<div style="display:inline-block;font:50px DoHyeon;color:#fff;background:#3a2a1a;padding:4px 20px;transform:rotate(-2deg)">${esc(s.num)}</div>` : ''}
+     <div style="font:${fit(s.title, 92, 900)}px/1.08 Pen;color:#1b1b1b;margin-top:10px">${rich(s.title, HL)}</div>
+   </div>
+   ${s.body ? `<div style="position:absolute;left:70px;right:70px;top:300px;padding:26px 36px;background:#fdfcf8;transform:rotate(-.8deg);box-shadow:0 14px 22px rgba(60,35,10,.25);z-index:3;
+      background-image:repeating-linear-gradient(transparent 0 58px,#cfe0f2 58px 60px);font:500 33px/60px Noto;color:#2b2118">${rich(s.body, HL, '#1b1b1b')}</div>
+      ${sticker('📎', 80, 270, 80, -20)}` : ''}
+   <div style="position:absolute;left:90px;top:520px;width:400px;height:760px;border-radius:56px;background:#111;padding:14px;transform:rotate(-3deg);box-shadow:0 26px 40px rgba(40,20,5,.45);z-index:4">
+     <div style="width:100%;height:100%;border-radius:44px;background:url(${srcUrl(here, s.shot)}) center/cover"></div>
+     <div style="position:absolute;left:50%;top:26px;width:110px;height:30px;margin-left:-55px;border-radius:20px;background:#111"></div>
+   </div>
+   ${ptape(210, 500, -6, 150, i + 2)}
+   <div style="position:absolute;left:560px;top:600px;display:flex;flex-direction:column;gap:56px;z-index:3">${notes}</div>
+   ${doodle.arrow(500, 1060, 150, 200)}
+   ${sticker(['✨', '💛', '👍', '🌟'][i % 4], 900, 1170, 90, 10)}
+   <div style="position:absolute;left:600px;top:1200px;font:44px/1.2 Pen;color:#c0392b;transform:rotate(-2deg)">↖ 이런 느낌!<br><span style="font-size:30px">(예시 그림)</span></div>
+   ${s.note ? `<div style="position:absolute;left:60px;right:60px;bottom:30px;font:500 24px/1.4 Noto;color:#3a2a1a">※ ${esc(s.note)}</div>` : ''}`;
+}
+
 function polaList(s, i, total, brand, here) {
+  if (s.shot) return polaShot(s, i, total, brand, here);
   const items = s.items ?? [];
   const tsize = fit(s.title, 100, 900);
   const notes = items.map((t, k) => {
