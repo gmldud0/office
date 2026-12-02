@@ -56,7 +56,8 @@ export function slideMag(slide, i, total, brand, here, font) {
         ${slide.sub ? `<div class="sub">${esc(slide.sub)}</div>` : ''}
       </div>`;
   } else if (slide.type === 'item') {
-    body = `${bg}${credit}${cnt}
+    const plain = bg ? '' : '<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 70% 0%,#24345e,#0d1424 65%)"></div>';
+    body = `${bg || plain}${credit}${cnt}${visual(slide)}
       <div class="box">
         ${slide.meta ? `<div class="meta">${esc(slide.meta)}</div>` : ''}
         <div class="t">${rich(slide.title, 'y')}${slide.tag ? `<span class="tag">(${esc(slide.tag)})</span>` : ''}</div>
@@ -84,4 +85,42 @@ export function slideMag(slide, i, total, brand, here, font) {
       </div>`;
   }
   return head(font) + body + '</body></html>';
+}
+
+// 사진 없는 item 카드의 위쪽 그림: 달력(cal) / 큰 숫자(big) / 날짜 칩(chips)
+// cal: {y, m, from, to, leave:[일], names:{일:"설날"}}  → 쉬는 날은 노란 칸, 연차는 노란 테두리
+function visual(s) {
+  if (s.cal) {
+    const { y, m, from, to, leave = [], names = {} } = s.cal;
+    const first = new Date(Date.UTC(y, m - 1, 1)).getUTCDay();
+    const days = new Date(Date.UTC(y, m, 0)).getUTCDate();
+    const cells = [];
+    for (let k = 0; k < first; k++) cells.push('<div></div>');
+    for (let d = 1; d <= days; d++) {
+      const dow = (first + d - 1) % 7;
+      const inR = d >= from && d <= to;
+      const isLeave = leave.includes(d);
+      const st = inR
+        ? isLeave
+          ? `border:4px dashed ${Y};color:${Y}`
+          : `background:${Y};color:#111`
+        : `color:${dow === 0 ? '#ff8a8a' : dow === 6 ? '#9ec3ff' : '#cfd5e2'}`;
+      const lab = isLeave ? '연차' : names[d] || '';
+      cells.push(`<div style="height:92px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;${st}"><div style="font:800 40px Noto">${d}</div>${lab ? `<div style="font:700 19px Noto;margin-top:-2px">${esc(lab)}</div>` : ''}</div>`);
+    }
+    return `<div style="position:absolute;left:62px;right:62px;top:96px">
+      <div style="font:800 40px Noto;margin-bottom:18px">${y}년 ${m}월</div>
+      <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:8px;text-align:center;font:600 24px Noto;color:#8f9ab3;margin-bottom:8px">${'일월화수목금토'.split('').map((w) => `<div>${w}</div>`).join('')}</div>
+      <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:8px">${cells.join('')}</div></div>`;
+  }
+  if (s.big) {
+    return `<div style="position:absolute;left:62px;right:62px;top:150px;text-align:left">
+      <div style="font:900 380px/1 Noto;color:${Y};letter-spacing:-16px">${esc(s.big)}</div>
+      ${s.bigSub ? `<div style="font:700 44px Noto;color:#dfe5f2;margin-top:10px">${esc(s.bigSub)}</div>` : ''}</div>`;
+  }
+  if (s.chips) {
+    return `<div style="position:absolute;left:62px;right:62px;top:110px;display:grid;grid-template-columns:1fr 1fr;gap:18px">
+      ${s.chips.map(([d, n]) => `<div style="background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.14);border-radius:20px;padding:20px 26px"><div style="font:800 40px Noto;color:${Y}">${esc(d)}</div><div style="font:600 30px Noto;color:#e6eaf3;margin-top:4px">${esc(n)}</div></div>`).join('')}</div>`;
+  }
+  return '';
 }
