@@ -8,6 +8,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { slideV2, V2_COLORS } from './design-v2.mjs';
 import { slideV3, V3_DESIGNS } from './design-v3.mjs';
+import { slideMag, MAG_DESIGNS } from './design-mag.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const queueDir = process.env.QUEUE_DIR ? path.resolve(process.env.QUEUE_DIR) : path.resolve(here, '..', 'queue');
@@ -261,7 +262,9 @@ for (const post of pack.posts) {
   const col = V2_COLORS[THEMES.indexOf(THEMES.find((x) => x.name === theme.name))];
   for (const [i, slide] of post.slides.entries()) {
     const fontUrl = (f) => pathToFileURL(path.join(here, 'fonts', f)).href;
-    writeFileSync(tmp, V3_DESIGNS.includes(post.design)
+    writeFileSync(tmp, MAG_DESIGNS.includes(post.design)
+      ? slideMag(slide, i, post.slides.length, brand, here, fontUrl)
+      : V3_DESIGNS.includes(post.design)
       ? slideV3(post.design, slide, i, post.slides.length, brand, here, fontUrl)
       : v2
       ? slideV2(slide, i, post.slides.length, brand, col, here, (f) => pathToFileURL(path.join(here, 'fonts', f)).href)
@@ -273,7 +276,7 @@ for (const post of pack.posts) {
     images.push(name);
   }
   writeFileSync(path.join(dir, 'post.json'), JSON.stringify({ caption: post.caption, images, slides: post.slides, brand, design: post.design }, null, 2) + '\n');
-  console.log(`✓ ${post.id} (${images.length}장, 디자인: ${V3_DESIGNS.includes(post.design) ? post.design : v2 ? 'v2 ' + col.name : theme.name})`);
+  console.log(`✓ ${post.id} (${images.length}장, 디자인: ${[...V3_DESIGNS, ...MAG_DESIGNS].includes(post.design) ? post.design : v2 ? 'v2 ' + col.name : theme.name})`);
 }
 rmSync(tmp, { force: true });
 await browser.close();
