@@ -13,6 +13,7 @@ import { pathToFileURL } from 'node:url';
 
 export const MAG_DESIGNS = ['mag'];
 const Y = '#ffe14d';
+const R = '#ff3b30';
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const rich = (s = '', cls = 'hl') => esc(s).replace(/\*\*(.+?)\*\*/g, `<span class="${cls}">$1</span>`).replace(/\n/g, '<br>');
 
@@ -29,12 +30,16 @@ function head(font) {
   .cnt{position:absolute;right:44px;top:34px;font:600 26px Noto;background:rgba(20,24,34,.62);padding:8px 20px;border-radius:999px;color:#eee}
   .box{position:absolute;left:62px;right:62px;bottom:84px}
   .meta{font:600 32px Noto;color:#f2f2f2;letter-spacing:-.5px}
-  .t{font:900 88px/1.12 Noto;letter-spacing:-3px;margin-top:14px}
+  .t{font:900 96px/1.1 Noto;letter-spacing:-4px;margin-top:14px;text-shadow:0 4px 20px rgba(0,0,0,.5)}
+  .hook{display:inline-block;background:${R};color:#fff;font:900 40px Noto;padding:10px 24px;border-radius:12px;transform:rotate(-2deg);box-shadow:5px 5px 0 rgba(0,0,0,.35);margin-bottom:22px}
+  .badge{position:absolute;left:44px;top:96px;background:${R};color:#fff;font:900 44px Noto;padding:12px 28px;border-radius:14px;transform:rotate(-3deg);box-shadow:6px 6px 0 rgba(0,0,0,.35)}
+  .stamp{position:absolute;right:56px;top:150px;width:230px;height:230px;border-radius:50%;background:${Y};color:#111;display:flex;align-items:center;justify-content:center;text-align:center;font:900 46px/1.1 Noto;transform:rotate(10deg);box-shadow:0 10px 30px rgba(0,0,0,.4);border:6px solid #111}
   .t .tag{font:800 44px Noto;color:${Y};letter-spacing:-1px;margin-left:8px;vertical-align:6px}
   .b{font:500 33px/1.58 Noto;color:#eef0f4;margin-top:30px;letter-spacing:-.5px}
   .brand{display:inline-flex;align-items:center;gap:10px;font:700 26px Noto;color:#fff;opacity:.92}
   .brand i{width:12px;height:12px;border-radius:50%;background:${Y};display:inline-block}
-  .ct{font:900 100px/1.16 Noto;letter-spacing:-4px;margin-top:22px;text-shadow:0 4px 24px rgba(0,0,0,.45)}
+  .ct{font:900 122px/1.12 Noto;letter-spacing:-6px;margin-top:22px;text-shadow:0 6px 28px rgba(0,0,0,.6)}
+  .r{color:${R}}
   .hl{background:${Y};color:#111;padding:0 14px;box-decoration-break:clone;-webkit-box-decoration-break:clone;text-shadow:none}
   .y{color:${Y}}
   .sub{font:600 36px Noto;color:#e6e6e6;margin-top:26px}
@@ -50,15 +55,18 @@ export function slideMag(slide, i, total, brand, here, font) {
   let body = '';
   if (slide.type === 'cover') {
     body = `${bg}${credit}
+      ${slide.badge ? `<div class="badge">${esc(slide.badge)}</div>` : ''}
+      ${slide.stamp ? `<div class="stamp">${rich(slide.stamp)}</div>` : ''}
       <div class="box" style="bottom:96px">
         <div class="brand"><i></i>${esc(brand.name.toLowerCase())} tip</div>
         <div class="ct">${rich(slide.title)}</div>
-        ${slide.sub ? `<div class="sub">${esc(slide.sub)}</div>` : ''}
+        ${slide.sub ? `<div class="sub">${rich(slide.sub)}</div>` : ''}
       </div>`;
   } else if (slide.type === 'item') {
     const plain = bg ? '' : '<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 70% 0%,#24345e,#0d1424 65%)"></div>';
     body = `${bg || plain}${credit}${cnt}${visual(slide)}
       <div class="box">
+        ${slide.hook ? `<div class="hook">${esc(slide.hook)}</div>` : ''}
         ${slide.meta ? `<div class="meta">${esc(slide.meta)}</div>` : ''}
         <div class="t">${rich(slide.title, 'y')}${slide.tag ? `<span class="tag">(${esc(slide.tag)})</span>` : ''}</div>
         ${slide.body ? `<div class="b">${rich(slide.body, 'y')}</div>` : ''}
@@ -68,7 +76,7 @@ export function slideMag(slide, i, total, brand, here, font) {
       <div class="box" style="top:300px;bottom:auto">
         <div class="brand"><i></i>${esc(brand.name.toLowerCase())} tip</div>
         <div class="ct" style="font-size:88px">${rich(slide.title)}</div>
-        ${slide.sub ? `<div class="sub">${esc(slide.sub)}</div>` : ''}
+        ${slide.sub ? `<div class="sub">${rich(slide.sub)}</div>` : ''}
         ${slide.ask ? `<div class="b" style="margin-top:60px;font-size:38px">💬 ${rich(slide.ask, 'y')}</div>` : ''}
       </div>
       <div style="position:absolute;left:62px;right:62px;bottom:100px;display:flex;gap:18px">
@@ -102,11 +110,11 @@ function visual(s) {
       const isLeave = leave.includes(d);
       const st = inR
         ? isLeave
-          ? `border:4px dashed ${Y};color:${Y}`
+          ? `background:${R};color:#fff;box-shadow:0 0 0 4px #fff inset`
           : `background:${Y};color:#111`
         : `color:${dow === 0 ? '#ff8a8a' : dow === 6 ? '#9ec3ff' : '#cfd5e2'}`;
       const lab = isLeave ? '연차' : names[d] || '';
-      cells.push(`<div style="height:92px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;${st}"><div style="font:800 40px Noto">${d}</div>${lab ? `<div style="font:700 19px Noto;margin-top:-2px">${esc(lab)}</div>` : ''}</div>`);
+      cells.push(`<div style="height:${Math.ceil((first + days) / 7) > 5 ? 84 : 92}px;line-height:1.15;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;${st}"><div style="font:800 40px Noto">${d}</div>${lab ? `<div style="font:700 19px Noto;margin-top:-2px">${esc(lab)}</div>` : ''}</div>`);
     }
     return `<div style="position:absolute;left:62px;right:62px;top:96px">
       <div style="font:800 40px Noto;margin-bottom:18px">${y}년 ${m}월</div>
