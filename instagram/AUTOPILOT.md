@@ -12,7 +12,7 @@ git fetch origin claude/bureau-des-agents-setup-dngl1h && git checkout claude/bu
 
 ## 0-1. 릴스 자동 게시는 잠시 끔 (2026-11-26 인스타 활동 제한 이후)
 - 하루 2개(-1- 오전 11시, -2- 오후 6시)는 그대로 (사용자 결정 2026-11-26).
-- 릴스 영상(reel.mp4)은 만들어 두되 자동으로 올리지 않는다(사용자가 직접 올릴 때 씀). 다시 켤지는 사용자에게 묻는다.
+- **2026-12-02부터 릴스 영상(reel.mp4)은 만들지 않는다**(사용자 요청: "내가 만들라고 하기 전까진"). 미리보기에서도 릴스와 릴스용 노래 추천은 보내지 않는다. 사용자가 다시 요청하면 그때 reel.mjs로 만든다.
 
 ## 1. 무엇을 만들지 정하기
 - 한국 시간 기준 **내일과 모레**, 하루 2개씩(`-1-` 오전 11시, `-2-` 오후 6시)이 `instagram/queue/`에 있어야 한다.
@@ -89,7 +89,7 @@ git fetch origin claude/bureau-des-agents-setup-dngl1h && git checkout claude/bu
 ## 5. 카드 만들기와 확인
 ```bash
 cd instagram/tools && node render.mjs ../content/YYYY-MM-DD.json   # queue/ 에 JPEG 생성, 디자인은 날짜로 자동 선택(3일마다 바뀜)
-node reel.mjs ../queue/YYYY-MM-DD-1-… ../queue/YYYY-MM-DD-2-…      # 릴스 전용 세로 영상(reel.mp4): 글이 한 줄씩 천천히 나타나는 영상 (카드 이어 붙이기 아님)
+# (지금은 실행하지 않음, 0-1 참고) node reel.mjs ../queue/YYYY-MM-DD-1-… ../queue/YYYY-MM-DD-2-…      # 릴스 전용 세로 영상(reel.mp4): 글이 한 줄씩 천천히 나타나는 영상 (카드 이어 붙이기 아님)
 ```
 - 카드 게시물이 올라갈 때 릴스도 함께 올라간다. 인스타가 격자에도 보여 주므로 사용자가 앱에서 직접 숨긴다.
 - 릴스는 **천천히, 읽을 수 있게**(사용자 피드백: 너무 빨라서 못 읽음) + **카드를 이어 붙인 느낌이 나지 않게**. reel.mjs가 글자 수에 맞춰 장면 길이를 정한다. 옛 reel.py는 쓰지 않는다.
