@@ -15,7 +15,7 @@ export const MAG_DESIGNS = ['mag'];
 const Y = '#ffe14d';
 const R = '#ff3b30';
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-const rich = (s = '', cls = 'hl') => esc(s).replace(/\*\*(.+?)\*\*/g, `<span class="${cls}">$1</span>`).replace(/\n/g, '<br>');
+const rich = (s = '', cls = 'hl') => esc(s).replace(/!!(.+?)!!/g, '<span class="rb">$1</span>').replace(/\*\*(.+?)\*\*/g, `<span class="${cls}">$1</span>`).replace(/\n/g, '<br>');
 
 function head(font) {
   return `<!doctype html><html><head><meta charset="utf-8"><style>
@@ -31,15 +31,21 @@ function head(font) {
   .box{position:absolute;left:62px;right:62px;bottom:84px}
   .meta{font:600 32px Noto;color:#f2f2f2;letter-spacing:-.5px}
   .t{font:900 96px/1.1 Noto;letter-spacing:-4px;margin-top:14px;text-shadow:0 4px 20px rgba(0,0,0,.5)}
-  .hook{display:inline-block;background:${R};color:#fff;font:900 40px Noto;padding:10px 24px;border-radius:12px;transform:rotate(-2deg);box-shadow:5px 5px 0 rgba(0,0,0,.35);margin-bottom:22px}
+  .hook{display:inline-block;background:${R};color:#fff;font:900 52px Noto;padding:12px 30px;border:4px solid #fff;border-radius:12px;transform:rotate(-2deg);box-shadow:5px 5px 0 rgba(0,0,0,.35);margin-bottom:22px}
   .badge{position:absolute;left:44px;top:96px;background:${R};color:#fff;font:900 44px Noto;padding:12px 28px;border-radius:14px;transform:rotate(-3deg);box-shadow:6px 6px 0 rgba(0,0,0,.35)}
   .stamp{position:absolute;right:56px;top:150px;width:230px;height:230px;border-radius:50%;background:${Y};color:#111;display:flex;align-items:center;justify-content:center;text-align:center;font:900 46px/1.1 Noto;transform:rotate(10deg);box-shadow:0 10px 30px rgba(0,0,0,.4);border:6px solid #111}
   .t .tag{font:800 44px Noto;color:${Y};letter-spacing:-1px;margin-left:8px;vertical-align:6px}
   .b{font:500 33px/1.58 Noto;color:#eef0f4;margin-top:30px;letter-spacing:-.5px}
   .brand{display:inline-flex;align-items:center;gap:10px;font:700 26px Noto;color:#fff;opacity:.92}
   .brand i{width:12px;height:12px;border-radius:50%;background:${Y};display:inline-block}
-  .ct{font:900 122px/1.12 Noto;letter-spacing:-6px;margin-top:22px;text-shadow:0 6px 28px rgba(0,0,0,.6)}
+  .ct{font:900 126px/1.12 Noto;letter-spacing:-6px;margin-top:22px;-webkit-text-stroke:6px #111;paint-order:stroke fill;text-shadow:0 8px 30px rgba(0,0,0,.7)}
   .r{color:${R}}
+  .rb{background:${R};color:#fff;padding:0 14px;box-decoration-break:clone;-webkit-box-decoration-break:clone;text-shadow:none}
+  .tape{position:absolute;left:-80px;right:-80px;height:74px;background:repeating-linear-gradient(-45deg,${Y} 0 34px,#111 34px 68px);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.45);z-index:5}
+  .tape span{background:#111;color:${Y};font:900 36px Noto;padding:4px 26px;letter-spacing:1px;white-space:nowrap}
+  .giant{position:absolute;font:900 400px/0.9 Noto;letter-spacing:-24px;color:${Y};-webkit-text-stroke:10px #111;paint-order:stroke fill;text-shadow:12px 14px 0 ${R},0 20px 60px rgba(0,0,0,.6);transform:rotate(-5deg);z-index:4}
+  .callout{position:absolute;background:${R};color:#fff;font:900 46px/1.15 Noto;padding:22px 30px;border-radius:26px;transform:rotate(5deg);box-shadow:8px 8px 0 #111;border:5px solid #fff;z-index:6;text-align:center}
+  .callout:after{content:'';position:absolute;left:60px;top:-34px;border:18px solid transparent;border-bottom:22px solid #fff}
   .hl{background:${Y};color:#111;padding:0 14px;box-decoration-break:clone;-webkit-box-decoration-break:clone;text-shadow:none}
   .y{color:${Y}}
   .sub{font:600 36px Noto;color:#e6e6e6;margin-top:26px}
@@ -57,14 +63,16 @@ export function slideMag(slide, i, total, brand, here, font) {
     body = `${bg}${credit}
       ${slide.badge ? `<div class="badge">${esc(slide.badge)}</div>` : ''}
       ${slide.stamp ? `<div class="stamp">${rich(slide.stamp)}</div>` : ''}
-      <div class="box" style="bottom:96px">
+      ${slide.tape ? `<div class="tape" style="top:0;transform:rotate(0deg)"><span>${esc(slide.tape)}</span></div>` : ''}
+      ${slide.giant ? `<div class="giant" style="${slide.giantPos || 'right:60px;top:300px'}">${esc(slide.giant)}</div>` : ''}
+      <div class="box" style="bottom:96px;z-index:5">
         <div class="brand"><i></i>${esc(brand.name.toLowerCase())} tip</div>
         <div class="ct">${rich(slide.title)}</div>
         ${slide.sub ? `<div class="sub">${rich(slide.sub)}</div>` : ''}
       </div>`;
   } else if (slide.type === 'item') {
-    const plain = bg ? '' : '<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 70% 0%,#24345e,#0d1424 65%)"></div>';
-    body = `${bg || plain}${credit}${cnt}${visual(slide)}
+    const plain = bg ? '' : '<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 85% 0%,#5a1620,transparent 45%),radial-gradient(ellipse at 10% 100%,#24345e,#0b0f1a 60%)"></div>';
+    body = `${bg || plain}${credit}${cnt}${visual(slide)}${slide.callout ? `<div class="callout" style="${slide.calloutPos || 'right:70px;top:560px'}">${rich(slide.callout)}</div>` : ''}
       <div class="box">
         ${slide.hook ? `<div class="hook">${esc(slide.hook)}</div>` : ''}
         ${slide.meta ? `<div class="meta">${esc(slide.meta)}</div>` : ''}
