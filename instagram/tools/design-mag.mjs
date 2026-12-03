@@ -80,7 +80,7 @@ export function slideMag(slide, i, total, brand, here, font) {
         ${slide.body ? `<div class="b">${rich(slide.body, 'y')}</div>` : ''}
       </div>`;
   } else if (slide.type === 'end') {
-    body = `<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 30% 20%,#1e2a4a,#0d1424 70%)"></div>${cnt}
+    body = `${slide.sky ? sky(i + 3) : '<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 30% 20%,#1e2a4a,#0d1424 70%)"></div>'}${cnt}
       <div class="box" style="top:300px;bottom:auto">
         <div class="brand"><i></i>${esc(brand.name.toLowerCase())} tip</div>
         <div class="ct" style="font-size:88px">${rich(slide.title)}</div>
@@ -131,7 +131,7 @@ function visual(s) {
   }
   if (s.big) {
     return `<div style="position:absolute;left:62px;right:62px;top:150px;text-align:left">
-      <div style="font:900 ${s.big.length > 3 ? 280 : 380}px/1 Noto;color:${Y};letter-spacing:-16px">${esc(s.big)}</div>
+      <div style="font:900 ${s.bigSize || (s.big.length > 3 ? 280 : 380)}px/1 Noto;color:${Y};letter-spacing:-16px">${esc(s.big)}</div>
       ${s.bigSub ? `<div style="font:700 44px Noto;color:#dfe5f2;margin-top:10px">${esc(s.bigSub)}</div>` : ''}</div>`;
   }
   if (s.chips) {
