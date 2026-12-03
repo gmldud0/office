@@ -57,7 +57,7 @@ const photoUrl = (p, here) => pathToFileURL(path.resolve(here, '..', p)).href;
 export function slideMag(slide, i, total, brand, here, font) {
   const cnt = `<div class="cnt">${i + 1}/${total}</div>`;
   const credit = slide.credit ? `<div class="credit">사진 · ${esc(slide.credit)}</div>` : '';
-  const bg = slide.photo ? `<div class="bg" style="background-image:url(${photoUrl(slide.photo, here)});background-position:${slide.photoPos || "center"}"></div><div class="shade"></div>` : '';
+  const bg = slide.photo ? `<div class="bg" style="background-image:url(${photoUrl(slide.photo, here)});background-position:${slide.photoPos || "center"}"></div><div class="shade"></div>` : slide.sky ? sky(i + 7) : '';
   let body = '';
   if (slide.type === 'cover') {
     body = `${bg}${credit}
@@ -131,12 +131,26 @@ function visual(s) {
   }
   if (s.big) {
     return `<div style="position:absolute;left:62px;right:62px;top:150px;text-align:left">
-      <div style="font:900 380px/1 Noto;color:${Y};letter-spacing:-16px">${esc(s.big)}</div>
+      <div style="font:900 ${s.big.length > 3 ? 280 : 380}px/1 Noto;color:${Y};letter-spacing:-16px">${esc(s.big)}</div>
       ${s.bigSub ? `<div style="font:700 44px Noto;color:#dfe5f2;margin-top:10px">${esc(s.bigSub)}</div>` : ''}</div>`;
   }
   if (s.chips) {
-    return `<div style="position:absolute;left:62px;right:62px;top:110px;display:grid;grid-template-columns:1fr 1fr;gap:18px">
-      ${s.chips.map(([d, n]) => `<div style="background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.14);border-radius:20px;padding:20px 26px"><div style="font:800 40px Noto;color:${Y}">${esc(d)}</div><div style="font:600 30px Noto;color:#e6eaf3;margin-top:4px">${esc(n)}</div></div>`).join('')}</div>`;
+    return `<div style="position:absolute;left:62px;right:62px;top:${s.chips.length <= 4 ? 130 : 110}px;display:grid;grid-template-columns:1fr 1fr;gap:${s.chips.length <= 4 ? 26 : 18}px">
+      ${s.chips.map(([d, n]) => `<div style="background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.14);border-radius:20px;padding:${s.chips.length <= 4 ? 40 : 20}px 30px"><div style="font:900 ${s.chips.length <= 4 ? 54 : 40}px Noto;color:${Y}">${esc(d)}</div><div style="font:600 ${s.chips.length <= 4 ? 34 : 30}px Noto;color:#e6eaf3;margin-top:8px">${esc(n)}</div></div>`).join('')}</div>`;
   }
   return '';
+}
+
+// 사진 대신 쓰는 밤하늘 그림 (코드로 그린 별 + 별똥별, 사진 아님)
+function sky(seed) {
+  let x = seed * 9301 + 49297;
+  const r = () => ((x = (x * 16807) % 2147483647) / 2147483647);
+  let st = '';
+  for (let k = 0; k < 170; k++) {
+    const s = 1.5 + r() * 3.5;
+    st += `<div style="position:absolute;left:${r() * 1080}px;top:${r() * 900}px;width:${s}px;height:${s}px;border-radius:50%;background:#fff;opacity:${0.35 + r() * 0.65};box-shadow:0 0 ${s * 3}px rgba(255,255,255,.8)"></div>`;
+  }
+  const streaks = [[760, 120, 520], [430, 260, 380], [930, 420, 300], [250, 80, 260]].map(([l, t, w]) =>
+    `<div style="position:absolute;left:${l}px;top:${t}px;width:${w}px;height:5px;border-radius:5px;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.95));transform:rotate(-32deg);transform-origin:right center;box-shadow:0 0 18px rgba(180,210,255,.9)"></div>`).join('');
+  return `<div style="position:absolute;inset:0;background:radial-gradient(ellipse at 70% 10%,#1d2f63,#070a18 70%)"></div>${st}${streaks}<div class="shade" style="background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(7,10,24,.85) 72%,rgba(7,10,24,.97) 100%)"></div>`;
 }
