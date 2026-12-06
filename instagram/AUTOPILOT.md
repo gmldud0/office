@@ -86,6 +86,13 @@ git fetch origin claude/bureau-des-agents-setup-dngl1h && git checkout claude/bu
 - 슬라이드 형식은 v2와 같다(cover/list/end). phone 전용: cover의 `notis`(알림 3개 이하, 지어낸 숫자 금지), `date`; list의 `check: true`와 `done: [번호]`(체크리스트), 항목은 "제목 — 설명". polaroid: list 항목은 포스트잇(3개 이하 권장), cover `sub`·`kicker`(포스트잇).
 - 도구: `tools/design-v3.mjs` (render.mjs가 post.design을 보고 고른다). 12/4부터는 사용자 결과 확인 후 정한다.
 
+## 4-3. 사진 매거진 "mag" (2026-12-04부터, 사용자 결정 2026-12-06 "매거진 자동으로")
+- 모든 게시물 `"design": "mag"` (tools/design-mag.mjs). 오전·오후 둘 다.
+- 주제: 요즘 한국에서 사람들이 관심 있는 **화제·시즌 주제**를 WebSearch로 찾는다 (예: 유행 디저트 결산, 신조어·밈 테스트, 연말정산 마감, 크리스마스 케이크 예약 마감, 연휴 정리). 저장할 만한 정리형(날짜·목록·마감)과 참여형(테스트·몇 개 해봤어?)을 섞는다.
+- 자극적인 표지: `tape`(경고 띠), `!!빨간 강조!!`, `hook`(빨간 알약). 단 큰 숫자는 너무 크지 않게(사용자 피드백 12/4) — `bigSize` 150~220, 표지 `giant`는 이모지 정도만.
+- 사진은 사람·가게·연예인·캐릭터 금지. 사진이 없으면 이모지(`big`), 달력(`cal`), 칩(`chips`), 밤하늘(`sky`)로 채운다.
+- 확인 못 한 숫자·날짜는 빼고, 캡션 끝에 출처(매체명)를 적는다. 같은 주제를 1주 안에 반복하지 않는다.
+
 ## 5. 카드 만들기와 확인
 ```bash
 cd instagram/tools && node render.mjs ../content/YYYY-MM-DD.json   # queue/ 에 JPEG 생성, 디자인은 날짜로 자동 선택(3일마다 바뀜)
