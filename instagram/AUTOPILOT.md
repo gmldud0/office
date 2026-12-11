@@ -93,6 +93,13 @@ git fetch origin claude/bureau-des-agents-setup-dngl1h && git checkout claude/bu
 - 사진은 사람·가게·연예인·캐릭터 금지. 사진이 없으면 이모지(`big`), 달력(`cal`), 칩(`chips`), 밤하늘(`sky`)로 채운다.
 - 확인 못 한 숫자·날짜는 빼고, 캡션 끝에 출처(매체명)를 적는다. 같은 주제를 1주 안에 반복하지 않는다.
 
+## 4-4. 팝 카드 "pop" (2026-12-11부터, 사용자 요청 "보내 준 시안과 비슷하게, 페이지는 적게 간단명료하게")
+- 모든 게시물 `"design": "pop"` (tools/design-pop.mjs). 4-3의 mag는 이제 쓰지 않는다. 주제 찾는 법·사진 규칙·숫자 확인·출처 규칙은 4-3 그대로.
+- 페이지는 3~4장만. 정리형: cover(burst) → list(#1~#5 점선 상자) → meme(제일 중요한 1개) → end. 참여형 테스트: cover(dark) → pick(번호 고르기 판) → list(번호별 결과).
+- 표지: 위에 작은 "@@…" 한 줄, 큰 테두리 글씨 2줄(둘째 줄 **노랑**), 큰 이모지 1~3개. 테스트 표지는 어두운 배경 + 둘째 줄 연두.
+- 글은 짧게. list 한 줄은 15자 안팎, meme의 손글씨 한 줄은 12자 안팎.
+- 다른 계정 화면은 베끼지 않는다(원리만). 사람·연예인 사진 대신 이모지로 장면을 만든다.
+
 ## 5. 카드 만들기와 확인
 ```bash
 cd instagram/tools && node render.mjs ../content/YYYY-MM-DD.json   # queue/ 에 JPEG 생성, 디자인은 날짜로 자동 선택(3일마다 바뀜)
