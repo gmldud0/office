@@ -8,6 +8,7 @@
 //  {type:"list", title, items:[...], note?, grid?:true}   items 안 **x** = 빨강 굵게
 //  {type:"pick", title, sub?, options:[[emoji,label],...]}
 //  {type:"end", title, ask}
+//  {type:"shot", src, title, sub?, source}   할인·이벤트 게시물: 공식 사이트 화면을 할인 부분만 잘라 넣는다(사람 나오는 부분은 자르기)
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 
@@ -92,6 +93,17 @@ export function slidePop(s, i, total, brand, here, font) {
         ${rows}
         ${s.note ? `<div style="margin-top:46px;text-align:center;font:600 32px/1.5 Noto;color:#666">${rich(s.note)}</div>` : ''}
       </div>`;
+  } else if (s.type === 'shot') {
+    const src = pathToFileURL(path.resolve(here, '..', s.src)).href;
+    b = `<div class="grid"></div>${cnt}
+      <div class="abs" style="left:56px;right:56px;top:80px;text-align:center">
+        <div class="lt" style="font-size:${s.size || 84}px;line-height:1.15">${rich(s.title)}</div>
+        ${s.sub ? `<div style="margin-top:20px;font:800 42px/1.35 Noto;letter-spacing:-1px">${rich(s.sub).replace(/class="k"/g, 'style="color:#e8201f"')}</div>` : ''}
+      </div>
+      <div class="abs" style="left:90px;right:90px;top:${s.sub ? 400 : 330}px;bottom:150px;display:flex;align-items:center;justify-content:center">
+        <img src="${src}" style="height:100%;width:auto;max-width:100%;object-fit:contain;border-radius:28px;border:6px solid #111;box-shadow:0 18px 40px rgba(0,0,0,.25)">
+      </div>
+      ${s.source ? `<div class="abs" style="left:0;right:0;bottom:70px;text-align:center;font:600 30px Noto;color:#666">화면 출처: ${esc(s.source)}</div>` : ''}`;
   } else if (s.type === 'pick') {
     const o = s.options || [];
     b = `<div class="abs" style="inset:0;background:linear-gradient(#eef6e2,#ffffff 40%)"></div>${cnt}

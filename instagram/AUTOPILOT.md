@@ -100,6 +100,13 @@ git fetch origin claude/bureau-des-agents-setup-dngl1h && git checkout claude/bu
 - 글은 짧게. list 한 줄은 15자 안팎, meme의 손글씨 한 줄은 12자 안팎.
 - 다른 계정 화면은 베끼지 않는다(원리만). 사람·연예인 사진 대신 이모지로 장면을 만든다.
 
+## 4-5. 할인·이벤트 게시물은 공식 사이트 화면 "shot" (2026-12-16 사용자 요청)
+- 할인·사전예약·쿠폰 같은 게시물은 배경 꾸미기 대신 **그 브랜드 공식 사이트 화면**을 직접 접속해 찍어 넣는다 (쿠폰 화면까진 필요 없음, 사이트 화면이면 충분).
+- 찍기: playwright로 viewport 430x900, deviceScaleFactor 3, waitUntil networkidle → 할인 문구·날짜가 있는 부분만 clip으로 잘라 instagram/shots/<날짜>-<브랜드>-<내용>.png 로 저장.
+- **사람(모델·연예인)이 보이는 부분은 반드시 잘라낸다.** 잘라도 사람이 남으면 그 화면은 쓰지 않는다.
+- 슬라이드: {"type":"shot","src":"shots/….png","title":"브랜드 **최대 30%**","sub":"마감 날짜","source":"○○ 공식 사이트"} — 카드 아래 "화면 출처"가 찍힌다. 캡션 출처 줄에도 같은 사이트를 적는다.
+- 숫자(할인율·날짜)는 찍은 화면에 보이는 것만 쓴다. 화면이 안 열리면 숫자를 쓰지 않는다.
+
 ## 5. 카드 만들기와 확인
 ```bash
 cd instagram/tools && node render.mjs ../content/YYYY-MM-DD.json   # queue/ 에 JPEG 생성, 디자인은 날짜로 자동 선택(3일마다 바뀜)

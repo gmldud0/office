@@ -75,6 +75,15 @@ export function slidePhoto(s, i, total, brand, here, font) {
           <div class="b ${w === 'me' ? 'me' : 'you'}">${rich(t).replace(/class="k"/g, w === 'me' ? 'style="color:#fff;text-decoration:underline;text-underline-offset:8px"' : 'class="k"')}</div></div>`).join('')}
         ${s.note ? `<div style="margin-top:20px;font:600 34px/1.4 Noto;color:#8a857c;text-align:center;letter-spacing:-1px">${rich(s.note)}</div>` : ''}
       </div>`;
+  } else if (s.type === 'shot') {
+    b = `<div class="abs" style="left:64px;right:64px;top:100px">
+        <div style="font:900 ${s.size || 74}px/1.2 Noto;letter-spacing:-3px">${rich(s.title)}</div>
+        ${s.sub ? `<div style="font:600 40px/1.4 Noto;color:#6d685f;margin-top:16px;letter-spacing:-1px">${rich(s.sub)}</div>` : ''}
+      </div>
+      <div class="abs" style="left:90px;right:90px;top:${s.sub ? 420 : 340}px;bottom:150px;display:flex;align-items:center;justify-content:center">
+        <img src="${img(s.src)}" style="height:100%;width:auto;max-width:100%;object-fit:contain;border-radius:32px;box-shadow:0 20px 50px rgba(0,0,0,.18)">
+      </div>
+      ${s.source ? `<div class="abs" style="left:0;right:0;bottom:70px;text-align:center;font:600 30px Noto;color:#8a857c">화면 출처: ${esc(s.source)}</div>` : ''}`;
   } else if (s.type === 'pick') {
     b = `<div class="abs" style="left:0;right:0;top:0;bottom:0;padding:120px 64px 0">
         <div style="font:900 74px/1.2 Noto;letter-spacing:-3px;text-align:center">${rich(s.title)}</div>
