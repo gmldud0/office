@@ -30,7 +30,7 @@ function head(font) {
   .cr{position:absolute;font:400 19px Noto;color:rgba(255,255,255,.7);text-shadow:0 1px 2px rgba(0,0,0,.6)}
   .box{display:inline-block;background:#fff;color:#111;font:800 74px/1.32 Noto;letter-spacing:-3px;padding:2px 22px 6px;border-radius:14px;margin:0 0 -4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
   .box .hl{background:#ffe14d;border-radius:6px;padding:0 6px}
-  .pen{font-family:Pen;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.45)}
+  .pen{font-family:Pen;color:#fff;text-shadow:0 0 3px rgba(0,0,0,.75),0 2px 10px rgba(0,0,0,.6)}
   .memo .hl{background:linear-gradient(transparent 52%,#ffe36b 52%,#ffe36b 92%,transparent 92%);padding:0 2px}
   .st{text-decoration:line-through;text-decoration-thickness:3px;color:#8e8e93}
   </style></head><body>`;
