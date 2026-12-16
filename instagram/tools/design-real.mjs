@@ -5,6 +5,7 @@
 // 슬라이드
 //  {type:"cover", src, credit?, pos?, lines:["한 줄","**형광**"], note?}   lines = 스토리식 흰 상자 글씨, note = 손글씨 한 줄
 //  {type:"memo", title, date?, items:[...], check?:true, foot?}          items 안 **x** = 형광펜, ~~x~~ = 줄긋기
+//  {type:"shot", src, lines:[...], note?, source}  할인형: 공식 사이트 화면 잘라 넣기(사람 부분 잘라내기)
 //  {type:"photo", src, credit?, pos?, note, note2?, arrow?:true}          사진 위 손글씨 메모(+화살표)
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -69,6 +70,14 @@ export function slideReal(s, i, total, brand, here, font) {
       ${s.arrow ? `<svg class="abs" style="left:${s.arrowLeft ?? 380}px;top:${s.arrowTop ?? 440}px" width="260" height="300" viewBox="0 0 260 300"><path d="M40 20 C 140 40, 200 120, 170 250" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M128 220 L172 262 L205 210" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>` : ''}
       ${s.note2 ? `<div class="abs" style="left:60px;right:60px;bottom:90px"><span class="box" style="font-size:50px;letter-spacing:-2px">${rich(s.note2)}</span></div>` : ''}
       ${s.credit ? `<div class="cr" style="right:30px;bottom:24px">${esc(s.credit)}</div>` : ''}`;
+  } else if (s.type === 'shot') {
+    b = `<div class="abs" style="inset:0;background:#f2f2f2"></div>
+      <div class="abs" style="left:60px;right:60px;top:90px;transform:rotate(-1.5deg);transform-origin:left top;line-height:1.45">
+        ${(s.lines || [s.title || '']).map(l => `<div class="box" style="box-shadow:0 2px 8px rgba(0,0,0,.08)">${rich(l)}</div>`).join('<br>')}</div>
+      <div class="abs" style="left:80px;right:80px;top:${s.imgTop ?? 380}px;bottom:200px;display:flex;align-items:flex-start;justify-content:center">
+        <img src="${img(s.src)}" style="height:100%;width:auto;max-width:100%;object-fit:contain;border-radius:24px;box-shadow:0 10px 30px rgba(0,0,0,.18);transform:rotate(1.5deg)"></div>
+      ${s.note ? `<div class="abs" style="left:70px;right:70px;bottom:100px;font:400 76px Pen;color:#222;transform:rotate(-2deg)">${esc(s.note)}</div>` : ''}
+      ${s.source ? `<div class="abs" style="right:40px;bottom:36px;font:400 26px Noto;color:#8e8e93">화면: ${esc(s.source)}</div>` : ''}`;
   }
   return head(font) + b + '</body></html>';
 }

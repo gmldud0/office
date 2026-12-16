@@ -108,7 +108,7 @@ git fetch origin claude/bureau-des-agents-setup-dngl1h && git checkout claude/bu
 - 숫자(할인율·날짜)는 찍은 화면에 보이는 것만 쓴다. 화면이 안 열리면 숫자를 쓰지 않는다.
 
 ## 4-6. 사람이 만든 느낌 "real" (2026-12-16 사용자 요청: "너무 AI 쓴 거 같잖아, 안 쓴 티를 내봐") — 12/17부터 모든 게시물 기본
-- pop·mag는 더 이상 쓰지 않는다. 모든 게시물 "design": "real" (할인형은 4-5 shot 카드를 섞는다 — real에 shot이 없으면 photo의 shot 사용 금지, memo 안에 출처 적기).
+- pop·mag는 더 이상 쓰지 않는다. 모든 게시물 "design": "real" (할인형은 4-5대로 찍은 사이트 화면을 real의 shot 카드로 넣는다: {"type":"shot","src":"shots/….png","lines":["파리바게뜨 케이크","**최대 30%**"],"note":"12/19까지래!","source":"파리바게뜨 공식 사이트"}).
 - 3장 기본: 정리형 = cover(실제 사진 + 스토리식 흰 글씨 상자 + 손글씨 한 줄) → memo(휴대폰 메모 화면 체크리스트, 형광펜 **x**, 줄긋기 ~~x~~) → photo(사진 위 손글씨 메모 + 화살표, 아래 한 줄 상자)
   참여형 = cover → memo(번호 보기, check:false, "댓글에 번호만 ㄱㄱ") → memo(번호별 결과)
 - 큰 이모지 그림·집중선·그라데이션·테두리 스티커 글씨·"저장 필수" 끝 장은 쓰지 않는다.
