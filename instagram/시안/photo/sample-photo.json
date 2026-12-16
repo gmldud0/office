@@ -1,0 +1,16 @@
+{"brand":{"name":"Yozmbom","handle":"yozmbom"},
+"posts":[
+{"id":"sample-photo-1-dry-lips","design":"photo","caption":"-",
+ "slides":[
+  {"type":"cover","src":"photos/ov-60b62772-mug.jpg","credit":"Photo: Maxwell GS · CC BY 2.0","label":"겨울 보습","title":"입술 쩍쩍,\n손등 거칠\n**이것만** 지켜요","sub":"입술·손 트러짐 막는 4가지"},
+  {"type":"list","src":"photos/ov-11b2c251-frost.jpg","credit":"Photo: NRCS North Dakota · PDM","title":"트러짐 막는 **4가지**","items":["입술은 **핥지 않기**","립밤은 **생각날 때마다**","손 씻으면 **바로 핸드크림**","샤워는 **미지근한 물**로"],"note":"샤워 끝나면 나오자마자 보습!"},
+  {"type":"chat","src":"photos/ov-2604af13-lipbalm.jpg","credit":"Photo: Mervi Emilia · CC BY 2.0","pos":"center 62%","lines":[["me","입술 또 텄어 😭\n각질 그냥 뜯을까?"],["you","**절대 안 돼!**\n피 나고 더 갈라져"],["me","그럼 어떡해..?"],["you","립밤 듬뿍 바르고\n**자연스럽게** 떨어지게 둬"]]},
+  {"type":"end","src":"photos/ov-07ec0bbf-snow.jpg","credit":"Photo: GlacierNPS · PDM","title":"겨울 내내 보게\n저장해 두세요","ask":"나는 입술파? 손등파?"}
+ ]},
+{"id":"sample-photo-2-weekend","design":"photo","caption":"-",
+ "slides":[
+  {"type":"cover","src":"photos/ov-07ec0bbf-snow.jpg","credit":"Photo: GlacierNPS · PDM","label":"재미로 보는 테스트","title":"추운 겨울 주말,\n**나는 어디에**\n있을까?"},
+  {"type":"pick","title":"이번 겨울 주말엔","sub":"딱 하나만 고르면?","options":[["🛌","이불 속"],["☕","카페"],["⛷️","설산"],["🎬","영화관"],["🛍️","쇼핑"],["🧹","집 정리"]]},
+  {"type":"list","src":"photos/ov-60b62772-mug.jpg","credit":"Photo: Maxwell GS · CC BY 2.0","pos":"center 35%","size":70,"title":"번호별 **주말 타입**","items":["이불 속 → **겨울잠 장인**","카페 → **따뜻한 충전형**","설산 → **추위도 즐김**","영화관 → **실내 몰입형**","쇼핑 → **연말 기분 내기**","집 정리 → **한 해 정리왕**"]}
+ ]}
+]}
