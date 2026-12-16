@@ -107,6 +107,15 @@ git fetch origin claude/bureau-des-agents-setup-dngl1h && git checkout claude/bu
 - 슬라이드: {"type":"shot","src":"shots/….png","title":"브랜드 **최대 30%**","sub":"마감 날짜","source":"○○ 공식 사이트"} — 카드 아래 "화면 출처"가 찍힌다. 캡션 출처 줄에도 같은 사이트를 적는다.
 - 숫자(할인율·날짜)는 찍은 화면에 보이는 것만 쓴다. 화면이 안 열리면 숫자를 쓰지 않는다.
 
+## 4-6. 사람이 만든 느낌 "real" (2026-12-16 사용자 요청: "너무 AI 쓴 거 같잖아, 안 쓴 티를 내봐") — 12/17부터 모든 게시물 기본
+- pop·mag는 더 이상 쓰지 않는다. 모든 게시물 "design": "real" (할인형은 4-5 shot 카드를 섞는다 — real에 shot이 없으면 photo의 shot 사용 금지, memo 안에 출처 적기).
+- 3장 기본: 정리형 = cover(실제 사진 + 스토리식 흰 글씨 상자 + 손글씨 한 줄) → memo(휴대폰 메모 화면 체크리스트, 형광펜 **x**, 줄긋기 ~~x~~) → photo(사진 위 손글씨 메모 + 화살표, 아래 한 줄 상자)
+  참여형 = cover → memo(번호 보기, check:false, "댓글에 번호만 ㄱㄱ") → memo(번호별 결과)
+- 큰 이모지 그림·집중선·그라데이션·테두리 스티커 글씨·"저장 필수" 끝 장은 쓰지 않는다.
+- 사진: Openverse(api.openverse.org, license=cc0,pdm,by) → /v1/images/<id>/thumb/?full_size=true 로 받아 instagram/photos/ 에 저장, CREDITS.md에 기록. 사람·가게·브랜드 글씨·캐릭터가 보이면 쓰지 않는다(작은 글씨는 흐림 처리 후 "일부 흐림" 표기).
+- 캡션도 사람 말투로: 반말·구어체, 이모지는 0~2개, "~해봐", "나만 그런 거 아니지" 같은 한 줄 공감, 끝에 "참고: 매체명" + "사진: 작가 (라이선스) / Flickr".
+- memo의 date는 만드는 날 밤 시간으로 적는다.
+
 ## 5. 카드 만들기와 확인
 ```bash
 cd instagram/tools && node render.mjs ../content/YYYY-MM-DD.json   # queue/ 에 JPEG 생성, 디자인은 날짜로 자동 선택(3일마다 바뀜)
