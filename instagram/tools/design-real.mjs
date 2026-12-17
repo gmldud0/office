@@ -47,7 +47,7 @@ export function slideReal(s, i, total, brand, here, font) {
       <div class="abs" style="left:58px;right:120px;top:${s.top ?? 170}px;transform:rotate(${rot}deg);transform-origin:left top;line-height:1.45">
         ${(s.lines || []).map(l => `<div class="box">${rich(l)}</div>`).join('<br>')}
       </div>
-      ${s.note ? `<div class="abs pen" style="left:${s.noteLeft ?? 90}px;top:${s.noteTop ?? 640}px;font-size:96px;transform:rotate(-4deg)">${esc(s.note)}</div>` : ''}
+      ${s.note ? `<div class="abs pen" style="${s.dark ? 'color:#1c1c1e;text-shadow:0 0 4px rgba(255,255,255,.9),0 0 12px rgba(255,255,255,.8);' : ''}left:${s.noteLeft ?? 90}px;top:${s.noteTop ?? 640}px;font-size:96px;transform:rotate(-4deg)">${esc(s.note)}</div>` : ''}
       ${s.credit ? `<div class="cr" style="right:30px;bottom:24px">${esc(s.credit)}</div>` : ''}`;
   } else if (s.type === 'memo') {
     const items = s.items || [];
@@ -66,7 +66,7 @@ export function slideReal(s, i, total, brand, here, font) {
   } else if (s.type === 'photo') {
     b = `<div class="ph" style="inset:0;background-image:url(${img(s.src)});background-position:${pos}"></div>
       <div class="abs" style="inset:0;background:rgba(0,0,0,.18)"></div>
-      <div class="abs pen" style="left:${s.noteLeft ?? 80}px;right:60px;top:${s.noteTop ?? 150}px;font-size:${s.noteSize || 104}px;line-height:1.05;transform:rotate(-3deg)">${esc(s.note).replace(/\n/g, '<br>')}</div>
+      <div class="abs pen" style="${s.dark ? 'color:#1c1c1e;text-shadow:0 0 4px rgba(255,255,255,.9),0 0 12px rgba(255,255,255,.8);' : ''}left:${s.noteLeft ?? 80}px;right:60px;top:${s.noteTop ?? 150}px;font-size:${s.noteSize || 104}px;line-height:1.05;transform:rotate(-3deg)">${esc(s.note).replace(/\n/g, '<br>')}</div>
       ${s.arrow ? `<svg class="abs" style="left:${s.arrowLeft ?? 380}px;top:${s.arrowTop ?? 440}px" width="260" height="300" viewBox="0 0 260 300"><path d="M40 20 C 140 40, 200 120, 170 250" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M128 220 L172 262 L205 210" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>` : ''}
       ${s.note2 ? `<div class="abs" style="left:60px;right:60px;bottom:90px"><span class="box" style="font-size:50px;letter-spacing:-2px">${rich(s.note2)}</span></div>` : ''}
       ${s.credit ? `<div class="cr" style="right:30px;bottom:24px">${esc(s.credit)}</div>` : ''}`;

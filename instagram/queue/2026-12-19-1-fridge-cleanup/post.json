@@ -1,0 +1,52 @@
+{
+  "caption": "연말 되면 냉장고 한 번은 비워야 하잖아.. 근데 막상 열면 뭐부터 할지 모르겠음\n\n찾아보고 메모해 둔 순서👇\n- 하루에 다 하지 말고 칸별로 며칠에 나눠 비우기\n- 기한 지난 거, 작년에 얼려 둔 전·떡처럼 안 먹을 건 과감히 버리기\n- 소스·음료·반찬·채소처럼 쓰임새별로 묶기\n- 냉동은 소분해서 날짜 적고 세워서 보관\n- 다시 꽉 채우지 말기 (냉기가 잘 돌아야 함)\n\n냄새 이상하거나 너무 오래된 건 아깝다고 먹지 말고 그냥 버려요\n\n참고: 위키트리, GQ 코리아\n사진: triviaqueen (CC BY 2.0) / Flickr\n\n우리 집 냉장고에서 제일 오래된 거 뭐야? 솔직하게 댓글ㅋㅋ\n\n#냉장고정리 #연말대청소 #살림꿀팁 #자취꿀팁 #생활꿀팁 #yozmbom",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "src": "photos/ov-55faf38b-empty-fridge.jpg",
+      "credit": "Photo: triviaqueen (CC BY 2.0)",
+      "lines": [
+        "연말 냉장고 정리",
+        "**이 순서로** 해봐"
+      ],
+      "note": "주말에 할 일 ㅋㅋ",
+      "noteTop": 560,
+      "noteLeft": 120,
+      "dark": true
+    },
+    {
+      "type": "memo",
+      "title": "냉장고 비우는 순서",
+      "date": "2026년 12월 17일 오후 9:20",
+      "items": [
+        "하루에 다 말고 **칸별로 나눠서**",
+        "기한 지난 거 · 안 먹을 거 버리기",
+        "소스 / 음료 / 반찬 / 채소 **묶기**",
+        "냉동은 소분 + 날짜 적고 세워서",
+        "~~다시 꽉 채우기~~ 여유 있게!"
+      ]
+    },
+    {
+      "type": "photo",
+      "src": "photos/ov-55faf38b-empty-fridge.jpg",
+      "credit": "Photo: triviaqueen (CC BY 2.0)",
+      "pos": "center 80%",
+      "note": "냄새 이상한 건\n아까워도 버리기",
+      "arrow": false,
+      "note2": "작년에 얼린 전·떡.. 이번엔 보내주자",
+      "dark": true
+    }
+  ],
+  "brand": {
+    "name": "Yozmbom",
+    "handle": "yozmbom",
+    "topic": "2030 생활 꿀팁",
+    "cta": "팔로우하면 매일 2개씩 받아 봐요"
+  },
+  "design": "real"
+}

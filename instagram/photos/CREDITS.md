@@ -8,3 +8,5 @@
 - ov-b28ce8d4-cat-bed.jpg — "in bed with the flu" by frankieleon, CC BY 2.0, https://www.flickr.com/photos/23307937@N04/8370846167
 - ov-7692df71-bokeh.jpg — "Christmas Lights Bokeh" by luizfilipe, CC BY 2.0, https://www.flickr.com/photos/53266362@N00/10830069313
 - shots/2026-12-paris-cake-badge.png — 파리바게뜨 공식 사이트(www.paris.co.kr) 첫 화면 배너 중 사전예약 배지 부분만 자름 (12/16 촬영, 모델 부분 제외)
+- ov-55faf38b-empty-fridge.jpg — "empty-fridge" by triviaqueen, CC BY 2.0, https://www.flickr.com/photos/40923255@N00/8367968569
+- ov-cf85ae6e-notebook.jpg — "01/30/2020" by Jonathan W, CC BY 2.0, https://www.flickr.com/photos/8135130@N02/49464559771
