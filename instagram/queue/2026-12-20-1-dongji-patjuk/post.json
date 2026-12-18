@@ -1,0 +1,52 @@
+{
+  "caption": "이번 주 화요일(12/22)이 동지래\n1년 중에 밤이 제일 긴 날\n\n찾아본 거 메모해 둠👇\n- 올해는 동짓달 중순이라 '중동지'\n- 애동지(초순)엔 팥죽 안 쑤는 풍속이 있는데 올해는 해당 없음\n- 팥죽이 붉은색이라 음기가 제일 강한 날에 양기를 받는다는 의미\n- 찹쌀 새알심은 가족 나이 수만큼 넣는 풍습\n\n화요일 저녁은 팥죽 한 그릇 각ㅋㅋ\n\n참고: 위키트리, 한국천문연구원 달력자료\n사진: NRCS North Dakota (Public Domain) / Flickr\n\n새알심 나이만큼 먹으면 배 터지는 사람 손🙋\n\n#동지 #동지팥죽 #팥죽 #중동지 #생활꿀팁 #yozmbom",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "src": "photos/ov-11b2c251-frost.jpg",
+      "credit": "Photo: NRCS North Dakota (PDM)",
+      "lines": [
+        "12월 22일 화요일",
+        "**동지**인 거 알아?"
+      ],
+      "note": "밤이 제일 긴 날",
+      "noteTop": 1000,
+      "noteLeft": 120,
+      "dark": true
+    },
+    {
+      "type": "memo",
+      "title": "동지 메모",
+      "date": "2026년 12월 18일 오후 9:12",
+      "items": [
+        "12월 22일(화) = **1년 중 밤이 제일 긴 날**",
+        "올해는 동짓달 중순 → **중동지**",
+        "~~애동지라 팥죽 패스~~ 올해는 먹어도 됨",
+        "붉은 팥 = 음기 센 날에 양기 받기",
+        "새알심은 **나이 수만큼** 넣는 풍습"
+      ]
+    },
+    {
+      "type": "photo",
+      "src": "photos/ov-11b2c251-frost.jpg",
+      "credit": "Photo: NRCS North Dakota (PDM)",
+      "pos": "center 30%",
+      "note": "화요일 저녁은\n팥죽 한 그릇",
+      "arrow": false,
+      "note2": "새알심 나이만큼은.. 좀 많은데",
+      "dark": true
+    }
+  ],
+  "brand": {
+    "name": "Yozmbom",
+    "handle": "yozmbom",
+    "topic": "2030 생활 꿀팁",
+    "cta": "팔로우하면 매일 2개씩 받아 봐요"
+  },
+  "design": "real"
+}
