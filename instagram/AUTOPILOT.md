@@ -113,6 +113,7 @@ git fetch origin claude/bureau-des-agents-setup-dngl1h && git checkout claude/bu
   참여형 = cover → memo(번호 보기, check:false, "댓글에 번호만 ㄱㄱ") → memo(번호별 결과)
 - 큰 이모지 그림·집중선·그라데이션·테두리 스티커 글씨·"저장 필수" 끝 장은 쓰지 않는다.
 - 사진: Openverse(api.openverse.org, license=cc0,pdm,by) → /v1/images/<id>/thumb/?full_size=true 로 받아 instagram/photos/ 에 저장, CREDITS.md에 기록. 사람·가게·브랜드 글씨·캐릭터가 보이면 쓰지 않는다(작은 글씨는 흐림 처리 후 "일부 흐림" 표기).
+  - Openverse가 "throttled"(요청 제한)이면: Flickr 검색 화면 https://www.flickr.com/search/?text=<영어검색어>&license=4%2C9%2C10&orientation=portrait 을 받아 "photo-lite-models" 항목(id·license·username·displayUrl)에서 고른다(4=CC BY 2.0, 9=CC0, 10=PDM). live.staticflickr.com 의 _b.jpg가 403인 사진은 건너뛴다. 받은 뒤 사진 페이지에서 creativecommons 링크로 라이선스를 다시 확인한다. 파일 이름은 fl-<id>-<내용>.jpg.
 - 캡션도 사람 말투로: 반말·구어체, 이모지는 0~2개, "~해봐", "나만 그런 거 아니지" 같은 한 줄 공감, 끝에 "참고: 매체명" + "사진: 작가 (라이선스) / Flickr".
 - memo의 date는 만드는 날 밤 시간으로 적는다.
 - 밝은 사진(흰 배경·눈 등)에서는 손글씨가 안 보이니 cover/photo에 "dark": true 를 넣어 검은 손글씨로 바꾼다. 몽타주에서 손글씨가 읽히는지 꼭 확인.
