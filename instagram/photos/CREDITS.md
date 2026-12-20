@@ -12,3 +12,5 @@
 - ov-cf85ae6e-notebook.jpg — "01/30/2020" by Jonathan W, CC BY 2.0, https://www.flickr.com/photos/8135130@N02/49464559771
 - fl-4742495573-knit.jpg — "Cashmere Ribbed Knit Detail" by stolte-sawa, CC BY 2.0, https://www.flickr.com/photos/8420299@N07/4742495573 (Flickr 직접 검색, 12/19 Openverse 요청 제한)
 - fl-4217314136-xmas-table.jpg — "Project 365 #360: 261209 Christmas Dinner!" by Pete, Public Domain Mark 1.0, https://www.flickr.com/photos/23408922@N07/4217314136 (Flickr 직접 검색)
+- fl-39791280192-humidifier-blur.jpg — "Humidifier Action" by Bill Smith, CC BY 2.0, https://www.flickr.com/photos/10688882@N00/39791280192 (기기 로고 흐림 처리)
+- fl-8194233960-tealights.jpg — "tea candle in the dark" by Markus Grossalber, CC BY 2.0, https://www.flickr.com/photos/58883622@N02/8194233960
