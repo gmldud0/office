@@ -16,3 +16,5 @@
 - fl-8194233960-tealights.jpg — "tea candle in the dark" by Markus Grossalber, CC BY 2.0, https://www.flickr.com/photos/58883622@N02/8194233960
 - fl-52884194476-blankets.jpg — "Warm" by We Like Sharing, CC0 1.0, https://www.flickr.com/photos/192018235@N04/52884194476
 - fl-55154147480-mandarins.jpg — "Mandarin Oranges" by Choo Yut Shing, Public Domain Mark 1.0, https://www.flickr.com/photos/25802865@N08/55154147480
+- fl-34484018071-instant-prints-blur.jpg — "Instant photo prints" by freestocks.org, CC0 1.0, https://www.flickr.com/photos/135396164@N05/34484018071 (사진 속 사진들 흐림 처리)
+- fl-5389478835-tteokbokki.jpg — "Street Food: Tteokbokki" by Ten-ele-ven, CC BY 2.0, https://www.flickr.com/photos/38902706@N03/5389478835
