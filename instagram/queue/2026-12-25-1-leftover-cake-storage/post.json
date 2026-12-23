@@ -1,0 +1,52 @@
+{
+  "caption": "어제 케이크 다 못 먹고 남은 사람 손.. 상자째 냉장고에 넣었으면 잠깐만\n\n찾아본 거 메모👇\n- 한꺼번에 다 자르지 말고 먹을 만큼만 자르기 (자른 면이 많을수록 마름)\n- 자른 면에는 랩을 딱 붙여 두기\n- 가게 상자는 밀폐가 아니라서 랩 붙이고 밀폐용기로 옮기기\n- 냉장고에, 밖에는 오래 두지 않기\n- 얼려도 되는지는 산 가게에 물어보는 게 확실 (생크림·생과일은 녹이면 식감 달라질 수 있음)\n- 언제까지 먹을지는 포장에 적힌 기한부터 보기\n\n맛있는 건 오늘 다 먹는 게 제일 안전함ㅋㅋ\n\n참고: 위키트리\n사진: freestocks.org (CC0) / Flickr\n\n케이크 남았어 다 먹었어? 🎂\n\n#케이크보관 #남은케이크 #크리스마스케이크 #생활꿀팁 #요리꿀팁 #yozmbom",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "src": "photos/fl-30476243840-cheesecake.jpg",
+      "credit": "Photo: freestocks.org (CC0)",
+      "pos": "center center",
+      "lines": [
+        "남은 케이크",
+        "**상자째 넣으면 안 됨**"
+      ],
+      "note": "어제 남은 거..",
+      "noteTop": 1080,
+      "noteLeft": 100
+    },
+    {
+      "type": "memo",
+      "title": "남은 케이크 보관",
+      "date": "2026년 12월 23일 오후 9:21",
+      "items": [
+        "먹을 만큼만 자르기",
+        "자른 면에 **랩 딱 붙이기**",
+        "상자 말고 **밀폐용기**로",
+        "냉장고에, 밖에 오래 두지 않기",
+        "냉동은 산 가게에 물어보기",
+        "기한은 포장에 적힌 것부터"
+      ]
+    },
+    {
+      "type": "photo",
+      "src": "photos/fl-30476243840-cheesecake.jpg",
+      "credit": "Photo: freestocks.org (CC0)",
+      "pos": "70% center",
+      "note": "자른 면이\n제일 빨리 마름",
+      "arrow": false,
+      "note2": "제일 안전한 건 오늘 다 먹기"
+    }
+  ],
+  "brand": {
+    "name": "Yozmbom",
+    "handle": "yozmbom",
+    "topic": "2030 생활 꿀팁",
+    "cta": "팔로우하면 매일 2개씩 받아 봐요"
+  },
+  "design": "real"
+}
