@@ -1,0 +1,31 @@
+{
+ "brand": {"name": "Yozmbom", "handle": "yozmbom", "topic": "2030 생활 꿀팁", "cta": "팔로우하면 매일 2개씩 받아 봐요"},
+ "posts": [
+  {
+   "id": "2026-12-26-1-delivery-box-cleanup",
+   "design": "real",
+   "caption": "연말이라 택배 상자 현관에 산처럼 쌓인 사람..? 버리기 전에 이것만\n\n찾아본 거 메모👇\n- 상자 접기 전에 송장부터 떼기 (접고 나면 찾기 귀찮음)\n- 이름만 지우면 안 됨, 바코드·QR에도 정보 있을 수 있음\n- 옆면·밑면에 붙은 송장도 한 번 더 확인\n- 테이프는 물에 적시지 말고 손으로 떼기\n- 송장·테이프는 종량제봉투, 상자는 종이류로\n- 뽁뽁이는 비닐류, 젤 아이스팩은 종량제봉투\n\n동네마다 기준이 조금 다를 수 있으니 애매하면 구청 안내 보기!\n\n참고: 서울시 카드뉴스, 위키트리\n사진: Anssi Koskinen (CC BY 2.0) / Flickr, 글씨 흐림\n\n너네 집 상자에도 고양이 들어가 있어?ㅋㅋ\n\n#택배상자 #분리배출 #개인정보 #연말정리 #생활꿀팁 #yozmbom",
+   "slides": [
+    {"type": "cover", "src": "photos/fl-391502791-cat-box-blur.jpg", "credit": "Photo: Anssi Koskinen (CC BY 2.0)", "pos": "center center",
+     "lines": ["택배 상자 버리기 전", "**송장부터 떼기**"], "note": "상자 주인 따로 있음", "noteTop": 1180, "noteLeft": 90, "dark": true},
+    {"type": "memo", "title": "택배 상자 버리는 순서", "date": "2026년 12월 24일 오후 9:14",
+     "items": ["접기 전에 **송장부터** 떼기", "바코드·QR까지 지우기", "옆면·밑면 송장도 확인", "테이프는 손으로 떼기", "송장·테이프 → 종량제봉투", "상자 → **종이류**, 뽁뽁이 → 비닐류"]},
+    {"type": "photo", "src": "photos/fl-391502791-cat-box-blur.jpg", "credit": "Photo: Anssi Koskinen (CC BY 2.0)", "pos": "center center",
+     "note": "애매하면\n구청 안내 보기", "arrow": false, "note2": "아이스팩(젤)은 통째로 종량제봉투", "dark": true}
+   ]
+  },
+  {
+   "id": "2026-12-26-2-best-buy-2026-test",
+   "design": "real",
+   "caption": "올해 산 것 중에 제일 잘 산 거 뭐야?\n\n댓글에 번호만 남겨줘 (재미로 보는 거임)\n\n1. 매일 쓰는 머그·텀블러 → 작은 행복 수집가\n2. 이불·베개 → 잠이 제일 중요한 사람\n3. 이어폰·헤드폰 → 출퇴근 생존파\n4. 운동화 → 일단 나가고 보는 타입\n5. 공연·여행 티켓 → 경험에 돈 쓰는 파\n6. 아무것도 안 삼 → 올해의 저축왕\n\n나는 1번.. 아침마다 쓰니까 본전 뽑음\n\n같은 번호일 것 같은 친구 태그해봐\n\n사진: Lauri (Public Domain) / Flickr\n\n#올해의소비 #잘산템 #연말결산 #심리테스트 #2026결산 #yozmbom",
+   "slides": [
+    {"type": "cover", "src": "photos/fl-52602279490-yellow-mug.jpg", "credit": "Photo: Lauri (Public Domain)", "pos": "center center",
+     "lines": ["올해 제일", "**잘 산 거 뭐야?**"], "note": "나는 이거", "noteTop": 1180, "noteLeft": 520},
+    {"type": "memo", "title": "올해 제일 잘 산 거", "check": false, "date": "2026년 12월 24일 오후 9:22",
+     "items": ["1. 매일 쓰는 머그·텀블러", "2. 이불·베개", "3. 이어폰·헤드폰", "4. 운동화", "5. 공연·여행 티켓", "6. 아무것도 안 삼"], "foot": "댓글에 번호만 ㄱㄱ"},
+    {"type": "memo", "title": "번호별 결과 (재미로 봐)", "check": false, "date": "2026년 12월 24일 오후 9:25",
+     "items": ["1 → 작은 행복 수집가", "2 → **잠이 제일** 중요", "3 → 출퇴근 생존파", "4 → 일단 나가고 보는 타입", "5 → **경험**에 돈 쓰는 파", "6 → 올해의 저축왕"]}
+   ]
+  }
+ ]
+}

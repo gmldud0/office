@@ -20,3 +20,5 @@
 - fl-5389478835-tteokbokki.jpg — "Street Food: Tteokbokki" by Ten-ele-ven, CC BY 2.0, https://www.flickr.com/photos/38902706@N03/5389478835
 - fl-30476243840-cheesecake.jpg — "Cinnamon cheese cake" by freestocks.org, CC0 1.0, https://www.flickr.com/photos/135396164@N05/30476243840
 - fl-4274605105-tree-bokeh.jpg — "Christmas tree lights in bokeh" by Nayuki, CC BY 2.0, https://www.flickr.com/photos/41506934@N03/4274605105
+- fl-391502791-cat-box-blur.jpg — "cat in a box" by Anssi Koskinen, CC BY 2.0, https://www.flickr.com/photos/92132559@N00/391502791 (상자 글씨 흐림)
+- fl-52602279490-yellow-mug.jpg — "Hot morning coffee" by Lauri, Public Domain Mark 1.0, https://www.flickr.com/photos/196810465@N05/52602279490

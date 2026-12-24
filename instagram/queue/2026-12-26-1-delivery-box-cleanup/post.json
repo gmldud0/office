@@ -1,0 +1,54 @@
+{
+  "caption": "연말이라 택배 상자 현관에 산처럼 쌓인 사람..? 버리기 전에 이것만\n\n찾아본 거 메모👇\n- 상자 접기 전에 송장부터 떼기 (접고 나면 찾기 귀찮음)\n- 이름만 지우면 안 됨, 바코드·QR에도 정보 있을 수 있음\n- 옆면·밑면에 붙은 송장도 한 번 더 확인\n- 테이프는 물에 적시지 말고 손으로 떼기\n- 송장·테이프는 종량제봉투, 상자는 종이류로\n- 뽁뽁이는 비닐류, 젤 아이스팩은 종량제봉투\n\n동네마다 기준이 조금 다를 수 있으니 애매하면 구청 안내 보기!\n\n참고: 서울시 카드뉴스, 위키트리\n사진: Anssi Koskinen (CC BY 2.0) / Flickr, 글씨 흐림\n\n너네 집 상자에도 고양이 들어가 있어?ㅋㅋ\n\n#택배상자 #분리배출 #개인정보 #연말정리 #생활꿀팁 #yozmbom",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "src": "photos/fl-391502791-cat-box-blur.jpg",
+      "credit": "Photo: Anssi Koskinen (CC BY 2.0)",
+      "pos": "center center",
+      "lines": [
+        "택배 상자 버리기 전",
+        "**송장부터 떼기**"
+      ],
+      "note": "상자 주인 따로 있음",
+      "noteTop": 1180,
+      "noteLeft": 90,
+      "dark": true
+    },
+    {
+      "type": "memo",
+      "title": "택배 상자 버리는 순서",
+      "date": "2026년 12월 24일 오후 9:14",
+      "items": [
+        "접기 전에 **송장부터** 떼기",
+        "바코드·QR까지 지우기",
+        "옆면·밑면 송장도 확인",
+        "테이프는 손으로 떼기",
+        "송장·테이프 → 종량제봉투",
+        "상자 → **종이류**, 뽁뽁이 → 비닐류"
+      ]
+    },
+    {
+      "type": "photo",
+      "src": "photos/fl-391502791-cat-box-blur.jpg",
+      "credit": "Photo: Anssi Koskinen (CC BY 2.0)",
+      "pos": "center center",
+      "note": "애매하면\n구청 안내 보기",
+      "arrow": false,
+      "note2": "아이스팩(젤)은 통째로 종량제봉투",
+      "dark": true
+    }
+  ],
+  "brand": {
+    "name": "Yozmbom",
+    "handle": "yozmbom",
+    "topic": "2030 생활 꿀팁",
+    "cta": "팔로우하면 매일 2개씩 받아 봐요"
+  },
+  "design": "real"
+}
