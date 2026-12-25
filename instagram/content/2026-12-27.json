@@ -1,0 +1,31 @@
+{
+ "brand": {"name": "Yozmbom", "handle": "yozmbom", "topic": "2030 생활 꿀팁", "cta": "팔로우하면 매일 2개씩 받아 봐요"},
+ "posts": [
+  {
+   "id": "2026-12-27-1-yearend-cleaning-order",
+   "design": "real",
+   "caption": "연말 대청소 하려고 걸레 들었다가 어디부터 할지 몰라서 다시 내려놓은 사람..\n\n순서만 알면 덜 힘들대. 메모👇\n- 시작 전에 안 쓰는 물건부터 버리기 (물건 적으면 청소도 빨리 끝남)\n- 바닥·책상 위 물건 먼저 치우기\n- 위에서 아래로: 조명·선반·창틀 → 책상·싱크대 → 바닥 마지막\n- 걸레는 빨아 둔 깨끗한 걸로 (더러운 걸레는 먼지만 퍼뜨림)\n- 소파 틈 먼지는 돌돌이로 훑기\n- 스위치·리모컨처럼 손 자주 닿는 곳도 한 번 닦기\n\n한 번에 다 하기 힘들면 오늘은 방 하나만 해도 됨!\n\n참고: 얼루어코리아, 레이디경향\n사진: Abdulla Al Muhairi (CC BY 2.0) / Flickr, 일부 흐림\n\n너네 대청소 할 때 제일 하기 싫은 곳 어디야?\n\n#대청소 #연말대청소 #청소순서 #청소꿀팁 #생활꿀팁 #yozmbom",
+   "slides": [
+    {"type": "cover", "src": "photos/fl-8974239941-tidy-desk-blur.jpg", "credit": "Photo: Abdulla Al Muhairi (CC BY 2.0)", "pos": "60% center",
+     "lines": ["연말 대청소", "**순서만 알면 덜 힘듦**"], "note": "어디부터 하지..", "noteTop": 1120, "noteLeft": 100, "dark": true},
+    {"type": "memo", "title": "대청소 순서", "date": "2026년 12월 25일 오후 9:17",
+     "items": ["안 쓰는 물건 **먼저 버리기**", "바닥·책상 위 물건 치우기", "**위에서 아래로**: 조명·선반·창틀", "→ 책상·싱크대 → 바닥 마지막", "걸레는 빨아 둔 깨끗한 걸로", "스위치·리모컨도 한 번 닦기"]},
+    {"type": "photo", "src": "photos/fl-8974239941-tidy-desk-blur.jpg", "credit": "Photo: Abdulla Al Muhairi (CC BY 2.0)", "pos": "60% center",
+     "note": "오늘은\n방 하나만", "arrow": false, "note2": "소파 틈 먼지는 돌돌이로", "dark": true}
+   ]
+  },
+  {
+   "id": "2026-12-27-2-new-year-day-test",
+   "design": "real",
+   "caption": "2027년 1월 1일 첫날 뭐 하면서 보낼 거야?\n\n댓글에 번호만 남겨줘 (재미로 보는 거임)\n\n1. 해돋이 보러 가기 → 새해는 의식이 중요한 사람\n2. 떡국 먹고 늦잠 → 근본 새해파\n3. 다이어리 첫 장 쓰기 → 계획 세우는 게 제일 설렘\n4. 친구랑 카운트다운하고 기절 → 텐션 담당\n5. 평소랑 똑같이 → 흔들리지 않는 타입\n6. 운동 시작 → 1월 1일의 나는 다르다\n\n나는 2번.. 떡국은 꼭 먹음\n\n같은 번호일 것 같은 친구 태그해봐\n\n사진: Marian May (CC BY 2.0) / Flickr\n\n#새해첫날 #2027 #해돋이 #심리테스트 #연말 #yozmbom",
+   "slides": [
+    {"type": "cover", "src": "photos/fl-32559697450-sea-sunrise.jpg", "credit": "Photo: Marian May (CC BY 2.0)", "pos": "center center",
+     "lines": ["새해 첫날", "**뭐 하면서 보낼 거야?**"], "note": "올해 얼마 안 남음", "noteTop": 1120, "noteLeft": 100},
+    {"type": "memo", "title": "1월 1일 뭐 할래", "check": false, "date": "2026년 12월 25일 오후 9:24",
+     "items": ["1. 해돋이 보러 가기", "2. 떡국 먹고 늦잠", "3. 다이어리 첫 장 쓰기", "4. 카운트다운하고 기절", "5. 평소랑 똑같이", "6. 운동 시작"], "foot": "댓글에 번호만 ㄱㄱ"},
+    {"type": "memo", "title": "번호별 결과 (재미로 봐)", "check": false, "date": "2026년 12월 25일 오후 9:27",
+     "items": ["1 → 새해는 **의식**이 중요", "2 → **근본** 새해파", "3 → 계획 세울 때 제일 설렘", "4 → 텐션 담당", "5 → 흔들리지 않는 타입", "6 → 1월 1일의 나는 다르다"]}
+   ]
+  }
+ ]
+}
