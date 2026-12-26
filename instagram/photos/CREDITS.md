@@ -24,3 +24,5 @@
 - fl-52602279490-yellow-mug.jpg — "Hot morning coffee" by Lauri, Public Domain Mark 1.0, https://www.flickr.com/photos/196810465@N05/52602279490
 - fl-8974239941-tidy-desk-blur.jpg — "مكتبي" by Abdulla Al Muhairi, CC BY 2.0, https://www.flickr.com/photos/57866029@N00/8974239941 (노트북·마우스 로고, 책 제목 흐림)
 - fl-32559697450-sea-sunrise.jpg — "Sunrise Sunset Sea Clouds Southwold 2017" by Marian May, CC BY 2.0, https://www.flickr.com/photos/24232165@N03/32559697450
+- fl-15985343998-frozen-puddle.jpg — "frozen puddle" by 35mmMan, CC BY 2.0, https://www.flickr.com/photos/79478905@N04/15985343998
+- fl-4737595-rainy-window.jpg — "rainy window" by *n3wjack's world in pixels, CC BY 2.0, https://www.flickr.com/photos/88875472@N00/4737595
