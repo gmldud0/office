@@ -1,0 +1,52 @@
+{
+  "caption": "귤 한 박스 사면 꼭 바닥에 몇 개 곰팡이 피어 있는 거 나만 그래..?\n\n마지막 귤까지 먹으려고 찾아봄👇\n- 받자마자 상자 뒤집어서 바닥 쪽부터 확인\n- 눌리거나 곰팡이 핀 건 바로 골라내기\n- 곰팡이 귤은 닦아서 다시 넣지 말고 버리기 (옆 귤로 옮아감)\n- 상자째 두지 말고 키친타월 깔고 한 층으로 펼치기\n- 꼭지 쪽이 아래로 가게 두면 덜 눌림\n- 따뜻한 방 말고 서늘한 곳, 집이 따뜻하면 냉장고 채소칸\n\n며칠에 한 번씩 뒤적여서 확인해 주는 게 제일 중요!\n\n참고: 레이디경향, 위키트리\n사진: sonictk (CC BY 2.0) / Flickr\n\n너네 귤 하루에 몇 개 먹어? 🍊\n\n#귤보관 #귤보관법 #겨울간식 #생활꿀팁 #요리꿀팁 #yozmbom",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "src": "photos/fl-397397454-mandarin-bowl.jpg",
+      "credit": "Photo: sonictk (CC BY 2.0)",
+      "pos": "center center",
+      "lines": [
+        "귤 한 박스 샀으면",
+        "**일단 뒤집기**"
+      ],
+      "note": "바닥 귤이 문제임",
+      "noteTop": 1140,
+      "noteLeft": 90
+    },
+    {
+      "type": "memo",
+      "title": "귤 보관법",
+      "date": "2026년 12월 27일 오후 9:16",
+      "items": [
+        "받자마자 **상자 뒤집어서** 확인",
+        "눌리거나 곰팡이 핀 건 바로 빼기",
+        "곰팡이 귤은 **닦지 말고 버리기**",
+        "키친타월 깔고 한 층으로 펼치기",
+        "꼭지 쪽이 아래로",
+        "서늘한 곳, 따뜻하면 채소칸"
+      ]
+    },
+    {
+      "type": "photo",
+      "src": "photos/fl-397397454-mandarin-bowl.jpg",
+      "credit": "Photo: sonictk (CC BY 2.0)",
+      "pos": "70% center",
+      "note": "며칠에 한 번\n뒤적여 보기",
+      "arrow": false,
+      "note2": "곰팡이는 옆 귤로 옮아감"
+    }
+  ],
+  "brand": {
+    "name": "Yozmbom",
+    "handle": "yozmbom",
+    "topic": "2030 생활 꿀팁",
+    "cta": "팔로우하면 매일 2개씩 받아 봐요"
+  },
+  "design": "real"
+}
