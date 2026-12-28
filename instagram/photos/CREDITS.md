@@ -28,3 +28,5 @@
 - fl-4737595-rainy-window.jpg — "rainy window" by *n3wjack's world in pixels, CC BY 2.0, https://www.flickr.com/photos/88875472@N00/4737595
 - fl-397397454-mandarin-bowl.jpg — "Mandarin Oranges Reduh" by sonictk, CC BY 2.0, https://www.flickr.com/photos/22349721@N00/397397454
 - fl-54648926208-alarm-clock-blur.jpg — "Bedroom alarm clock" by Eric Nguyen, Public Domain Mark 1.0, https://www.flickr.com/photos/203048287@N03/54648926208 (시계 로고 흐림)
+- fl-50092126643-red-flask-blur.jpg — "Vacuum Flask" by bfishadow, CC BY 2.0, https://www.flickr.com/photos/61368956@N00/50092126643 (로고 흐림)
+- fl-83867359-cards-blur.jpg — "cards" by liz west, CC BY 2.0, https://www.flickr.com/photos/53133240@N00/83867359 (구석 글씨 흐림)

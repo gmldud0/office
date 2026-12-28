@@ -1,0 +1,31 @@
+{
+ "brand": {"name": "Yozmbom", "handle": "yozmbom", "topic": "2030 생활 꿀팁", "cta": "팔로우하면 매일 2개씩 받아 봐요"},
+ "posts": [
+  {
+   "id": "2026-12-30-1-tumbler-cleaning",
+   "design": "real",
+   "caption": "겨울이라 매일 따뜻한 거 담아 다니는 텀블러.. 뚜껑 열면 커피 냄새 나는 사람 손\n\n찾아본 세척법 메모👇\n- 따뜻한 물에 베이킹소다 풀고 뚜껑 살짝 열어서 잠깐 두기\n- 물때는 식초 탄 물로 닦고 흐르는 물에 여러 번 헹구기 (식초 냄새 안 남게)\n- 고무패킹은 꼭 빼서 따로, 틈은 작은 솔이나 칫솔로\n- 평소엔 중성 주방세제로 본체·뚜껑·패킹 다 같이\n- 스테인리스는 염소계 표백제 X\n- 씻고 나면 뚜껑 열어서 완전히 말리기\n\n씻어도 패킹에서 냄새 계속 나면 패킹 바꿀 때 된 거!\n\n참고: 위키트리\n사진: bfishadow (CC BY 2.0) / Flickr, 로고 흐림\n\n너네 텀블러에 주로 뭐 담아? ☕\n\n#텀블러세척 #보온병 #베이킹소다 #주방꿀팁 #생활꿀팁 #yozmbom",
+   "slides": [
+    {"type": "cover", "src": "photos/fl-50092126643-red-flask-blur.jpg", "credit": "Photo: bfishadow (CC BY 2.0)", "pos": "center center",
+     "lines": ["텀블러 커피 냄새", "**패킹부터 빼 봐**"], "note": "뚜껑 열면 냄새남..", "noteTop": 1140, "noteLeft": 90, "dark": true},
+    {"type": "memo", "title": "텀블러 세척법", "date": "2026년 12월 28일 오후 9:18",
+     "items": ["따뜻한 물 + **베이킹소다** 잠깐 두기", "물때는 식초물, 여러 번 헹구기", "**고무패킹 빼서** 따로 닦기", "평소엔 중성 주방세제로", "스테인리스는 염소계 표백제 X", "뚜껑 열고 **완전히 말리기**"]},
+    {"type": "photo", "src": "photos/fl-50092126643-red-flask-blur.jpg", "credit": "Photo: bfishadow (CC BY 2.0)", "pos": "center center",
+     "note": "냄새 계속 나면\n패킹 교체", "arrow": false, "note2": "틈새는 작은 솔이나 칫솔로", "dark": true}
+   ]
+  },
+  {
+   "id": "2026-12-30-2-new-year-message-test",
+   "design": "real",
+   "caption": "새해 인사 너는 어떻게 보내는 타입이야?\n\n댓글에 번호만 남겨줘 (재미로 보는 거임)\n\n1. 단톡방에 한 번에 → 효율 끝판왕\n2. 한 명 한 명 장문 → 정 많은 사람\n3. 이모티콘 하나만 → 말보다 짤\n4. 받으면 답장만 → 선톡은 어려운 타입\n5. 자정 땡 하자마자 → 타이밍 장인\n6. 1월 3일쯤 생각남 → 늦어도 마음은 진심\n\n나는 4번.. 먼저 보내는 게 왜 이렇게 어렵지\n\n새해 인사 먼저 보내고 싶은 사람 태그해봐\n\n사진: liz west (CC BY 2.0) / Flickr, 일부 흐림\n\n#새해인사 #연말 #새해 #심리테스트 #2027 #yozmbom",
+   "slides": [
+    {"type": "cover", "src": "photos/fl-83867359-cards-blur.jpg", "credit": "Photo: liz west (CC BY 2.0)", "pos": "center center",
+     "lines": ["새해 인사", "**너는 어떻게 보내?**"], "note": "선톡 어려움", "noteTop": 1140, "noteLeft": 520},
+    {"type": "memo", "title": "새해 인사 타입", "check": false, "date": "2026년 12월 28일 오후 9:25",
+     "items": ["1. 단톡방에 한 번에", "2. 한 명 한 명 장문", "3. 이모티콘 하나만", "4. 받으면 답장만", "5. 자정 땡 하자마자", "6. 1월 3일쯤 생각남"], "foot": "댓글에 번호만 ㄱㄱ"},
+    {"type": "memo", "title": "번호별 결과 (재미로 봐)", "check": false, "date": "2026년 12월 28일 오후 9:28",
+     "items": ["1 → **효율** 끝판왕", "2 → 정 많은 사람", "3 → 말보다 짤", "4 → 선톡은 어려운 타입", "5 → **타이밍** 장인", "6 → 늦어도 마음은 진심"]}
+   ]
+  }
+ ]
+}
