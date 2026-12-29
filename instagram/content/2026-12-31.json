@@ -1,0 +1,31 @@
+{
+ "brand": {"name": "Yozmbom", "handle": "yozmbom", "topic": "2030 생활 꿀팁", "cta": "팔로우하면 매일 2개씩 받아 봐요"},
+ "posts": [
+  {
+   "id": "2026-12-31-1-tteokguk-rice-cake-storage",
+   "design": "real",
+   "caption": "떡국떡 한 봉지 사면 한 번에 다 못 먹고 냉장고에서 딱딱해지는 거.. 나만 그런 거 아니지\n\n찾아본 거 메모👇\n- 오래 둘 떡은 물에 불리지 말고 그대로 냉동\n- 한 번 끓일 만큼씩 나눠서 지퍼백에\n- 공기 최대한 빼고 밀봉하면 덜 마르고 덜 붙음\n- 굳은 떡은 따뜻한 물 말고 찬물에 불리기\n- 불린 떡은 며칠씩 두지 말고 바로 끓이기\n- 냉동 떡은 제품 설명 먼저 보기 (얼린 채로 넣으라는 것도 있음)\n\n전자레인지로 녹일 땐 젖은 키친타월 감싸서 조금씩 끊어 돌리기!\n\n참고: 위키트리\n사진: Dan Perry (CC BY 2.0) / Flickr, 제품 글씨 흐림\n\n너네는 떡국에 뭐 올려 먹어?\n\n#떡국 #떡국떡 #떡보관법 #냉동보관 #생활꿀팁 #yozmbom",
+   "slides": [
+    {"type": "cover", "src": "photos/fl-3356320311-freezer-bags-blur.jpg", "credit": "Photo: Dan Perry (CC BY 2.0)", "pos": "center top",
+     "lines": ["남은 떡국떡", "**불리지 말고 그대로 냉동**"], "dark": true},
+    {"type": "memo", "title": "떡국떡 보관", "date": "2026년 12월 29일 오후 9:21",
+     "items": ["오래 둘 떡은 **불리지 말고** 냉동", "한 번 끓일 만큼씩 **소분**", "공기 빼고 밀봉 → 덜 마르고 덜 붙음", "굳은 떡은 **찬물**에 불리기", "불린 떡은 바로 끓이기", "냉동 떡은 제품 설명 먼저 보기"]},
+    {"type": "photo", "src": "photos/fl-3356320311-freezer-bags-blur.jpg", "credit": "Photo: Dan Perry (CC BY 2.0)", "pos": "center top",
+     "note": "한 번 먹을 만큼씩\n나눠 두기", "arrow": false, "note2": "전자레인지는 젖은 키친타월 감싸서", "dark": true}
+   ]
+  },
+  {
+   "id": "2026-12-31-2-new-year-goal-test",
+   "design": "real",
+   "caption": "내년 목표 딱 하나만 고르라면 뭐야?\n\n댓글에 번호만 남겨줘 (재미로 보는 거임)\n\n1. 돈 모으기 → 통장 보면 웃고 싶은 사람\n2. 운동 꾸준히 → 이번엔 진짜라는 사람\n3. 일찍 자기 → 수면이 곧 복지\n4. 여행 많이 가기 → 연차 계획부터 세우는 타입\n5. 새로운 거 배우기 → 성장 욕심 있는 사람\n6. 그냥 지금처럼 → 무탈이 제일 큰 목표\n\n나는 6번.. 올해만큼만 버티면 성공\n\n같이 목표 지킬 친구 태그해봐\n\n사진: freestocks.org (CC0) / Flickr\n\n#새해목표 #새해계획 #연말 #심리테스트 #2027 #yozmbom",
+   "slides": [
+    {"type": "cover", "src": "photos/fl-32141003485-resolutions-note.jpg", "credit": "Photo: freestocks.org (CC0)", "pos": "center center",
+     "lines": ["내년 목표", "**딱 하나만 고르면?**"], "note": "올해 마지막 날", "noteTop": 560, "noteLeft": 600},
+    {"type": "memo", "title": "내년 목표 하나만", "check": false, "date": "2026년 12월 29일 오후 9:30",
+     "items": ["1. 돈 모으기", "2. 운동 꾸준히", "3. 일찍 자기", "4. 여행 많이 가기", "5. 새로운 거 배우기", "6. 그냥 지금처럼"], "foot": "댓글에 번호만 ㄱㄱ"},
+    {"type": "memo", "title": "번호별 결과 (재미로 봐)", "check": false, "date": "2026년 12월 29일 오후 9:33",
+     "items": ["1 → 통장 보면 웃고 싶은 사람", "2 → **이번엔 진짜**라는 사람", "3 → 수면이 곧 복지", "4 → 연차 계획부터 세우는 타입", "5 → 성장 욕심 있는 사람", "6 → **무탈**이 제일 큰 목표"]}
+   ]
+  }
+ ]
+}

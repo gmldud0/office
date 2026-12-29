@@ -30,3 +30,5 @@
 - fl-54648926208-alarm-clock-blur.jpg — "Bedroom alarm clock" by Eric Nguyen, Public Domain Mark 1.0, https://www.flickr.com/photos/203048287@N03/54648926208 (시계 로고 흐림)
 - fl-50092126643-red-flask-blur.jpg — "Vacuum Flask" by bfishadow, CC BY 2.0, https://www.flickr.com/photos/61368956@N00/50092126643 (로고 흐림)
 - fl-83867359-cards-blur.jpg — "cards" by liz west, CC BY 2.0, https://www.flickr.com/photos/53133240@N00/83867359 (구석 글씨 흐림)
+- fl-3356320311-freezer-bags-blur.jpg — "Foodsaver bags in the freezer" by Dan Perry, CC BY 2.0, https://www.flickr.com/photos/71018547@N00/3356320311 (제품 글씨 흐림)
+- fl-32141003485-resolutions-note.jpg — "New Year's Resolutions" by freestocks.org, CC0 1.0, https://www.flickr.com/photos/135396164@N05/32141003485

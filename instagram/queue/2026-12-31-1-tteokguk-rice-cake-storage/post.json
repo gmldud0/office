@@ -1,0 +1,51 @@
+{
+  "caption": "떡국떡 한 봉지 사면 한 번에 다 못 먹고 냉장고에서 딱딱해지는 거.. 나만 그런 거 아니지\n\n찾아본 거 메모👇\n- 오래 둘 떡은 물에 불리지 말고 그대로 냉동\n- 한 번 끓일 만큼씩 나눠서 지퍼백에\n- 공기 최대한 빼고 밀봉하면 덜 마르고 덜 붙음\n- 굳은 떡은 따뜻한 물 말고 찬물에 불리기\n- 불린 떡은 며칠씩 두지 말고 바로 끓이기\n- 냉동 떡은 제품 설명 먼저 보기 (얼린 채로 넣으라는 것도 있음)\n\n전자레인지로 녹일 땐 젖은 키친타월 감싸서 조금씩 끊어 돌리기!\n\n참고: 위키트리\n사진: Dan Perry (CC BY 2.0) / Flickr, 제품 글씨 흐림\n\n너네는 떡국에 뭐 올려 먹어?\n\n#떡국 #떡국떡 #떡보관법 #냉동보관 #생활꿀팁 #yozmbom",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "src": "photos/fl-3356320311-freezer-bags-blur.jpg",
+      "credit": "Photo: Dan Perry (CC BY 2.0)",
+      "pos": "center top",
+      "lines": [
+        "남은 떡국떡",
+        "**불리지 말고 그대로 냉동**"
+      ],
+      "dark": true
+    },
+    {
+      "type": "memo",
+      "title": "떡국떡 보관",
+      "date": "2026년 12월 29일 오후 9:21",
+      "items": [
+        "오래 둘 떡은 **불리지 말고** 냉동",
+        "한 번 끓일 만큼씩 **소분**",
+        "공기 빼고 밀봉 → 덜 마르고 덜 붙음",
+        "굳은 떡은 **찬물**에 불리기",
+        "불린 떡은 바로 끓이기",
+        "냉동 떡은 제품 설명 먼저 보기"
+      ]
+    },
+    {
+      "type": "photo",
+      "src": "photos/fl-3356320311-freezer-bags-blur.jpg",
+      "credit": "Photo: Dan Perry (CC BY 2.0)",
+      "pos": "center top",
+      "note": "한 번 먹을 만큼씩\n나눠 두기",
+      "arrow": false,
+      "note2": "전자레인지는 젖은 키친타월 감싸서",
+      "dark": true
+    }
+  ],
+  "brand": {
+    "name": "Yozmbom",
+    "handle": "yozmbom",
+    "topic": "2030 생활 꿀팁",
+    "cta": "팔로우하면 매일 2개씩 받아 봐요"
+  },
+  "design": "real"
+}
