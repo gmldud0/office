@@ -1,0 +1,54 @@
+{
+  "caption": "새해 첫날 카드 내역 봤는데 안 쓰는 구독이 아직도 빠져나가고 있었음.. 나만 이래?\n\n새해 맞이 구독 정리 순서 메모👇\n- 카드·은행 내역에서 매달 같은 날 같은 금액 빠지는 거 찾기\n- 카드사 앱 '정기결제' 메뉴도 확인\n- 앱스토어·플레이스토어로 결제한 건 카드 내역에 안 보일 수 있으니 따로 보기 (아이폰: 설정 → 내 이름 → 구독)\n- 홈페이지에서 결제한 건 그 사이트 계정 메뉴에서 해지\n- 비슷한 기능 겹치면 하나만 남기기\n- 해지 완료 화면 캡처해 두고 다음 달 내역 한 번 더 확인\n\n무료체험 시작할 땐 해지 알림부터 맞춰 두기!\n\n참고: 카드고릴라, KB국민카드\n사진: Free photo on UkrMedia (CC BY 2.0) / Flickr, 로고 흐림\n\n너네 지금 구독 몇 개 하고 있어?\n\n#구독정리 #정기결제 #새해 #절약 #생활꿀팁 #yozmbom",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg"
+  ],
+  "slides": [
+    {
+      "type": "cover",
+      "src": "photos/fl-47277994961-calculator-bills-blur.jpg",
+      "credit": "Photo: Free photo on UkrMedia (CC BY 2.0)",
+      "pos": "center center",
+      "lines": [
+        "새해 첫날 할 일",
+        "**안 쓰는 구독 끊기**"
+      ],
+      "dark": true
+    },
+    {
+      "type": "memo",
+      "title": "구독 정리 순서",
+      "date": "2027년 1월 1일 오전 10:12",
+      "items": [
+        "카드 내역에서 **매달 같은 금액** 찾기",
+        "카드사 앱 정기결제 메뉴 보기",
+        "**앱스토어 결제**는 따로 확인",
+        "홈페이지 결제는 그 사이트에서 해지",
+        "겹치는 서비스는 하나만",
+        "해지 화면 캡처 → **다음 달 재확인**"
+      ]
+    },
+    {
+      "type": "photo",
+      "src": "photos/fl-47277994961-calculator-bills-blur.jpg",
+      "credit": "Photo: Free photo on UkrMedia (CC BY 2.0)",
+      "pos": "center center",
+      "note": "무료체험은\n해지 알림부터",
+      "arrow": false,
+      "note2": "아이폰: 설정 → 내 이름 → 구독",
+      "dark": false,
+      "noteTop": 930,
+      "noteLeft": 560,
+      "noteSize": 88
+    }
+  ],
+  "brand": {
+    "name": "Yozmbom",
+    "handle": "yozmbom",
+    "topic": "2030 생활 꿀팁",
+    "cta": "팔로우하면 매일 2개씩 받아 봐요"
+  },
+  "design": "real"
+}

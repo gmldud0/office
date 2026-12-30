@@ -32,3 +32,5 @@
 - fl-83867359-cards-blur.jpg — "cards" by liz west, CC BY 2.0, https://www.flickr.com/photos/53133240@N00/83867359 (구석 글씨 흐림)
 - fl-3356320311-freezer-bags-blur.jpg — "Foodsaver bags in the freezer" by Dan Perry, CC BY 2.0, https://www.flickr.com/photos/71018547@N00/3356320311 (제품 글씨 흐림)
 - fl-32141003485-resolutions-note.jpg — "New Year's Resolutions" by freestocks.org, CC0 1.0, https://www.flickr.com/photos/135396164@N05/32141003485
+- fl-47277994961-calculator-bills-blur.jpg — "payment of bills" by Free photo on UkrMedia, CC BY 2.0, https://www.flickr.com/photos/163761299@N02/47277994961 (브랜드 글씨·로고 흐림)
+- fl-53691450268-hotteok-cup-blur.jpg — "hotteok mania" by lazy fri13th, CC BY 2.0, https://www.flickr.com/photos/73479994@N00/53691450268 (컵 로고 흐림)

@@ -1,0 +1,104 @@
+{
+ "brand": {
+  "name": "Yozmbom",
+  "handle": "yozmbom",
+  "topic": "2030 생활 꿀팁",
+  "cta": "팔로우하면 매일 2개씩 받아 봐요"
+ },
+ "posts": [
+  {
+   "id": "2027-01-01-1-subscription-cleanup",
+   "design": "real",
+   "caption": "새해 첫날 카드 내역 봤는데 안 쓰는 구독이 아직도 빠져나가고 있었음.. 나만 이래?\n\n새해 맞이 구독 정리 순서 메모👇\n- 카드·은행 내역에서 매달 같은 날 같은 금액 빠지는 거 찾기\n- 카드사 앱 '정기결제' 메뉴도 확인\n- 앱스토어·플레이스토어로 결제한 건 카드 내역에 안 보일 수 있으니 따로 보기 (아이폰: 설정 → 내 이름 → 구독)\n- 홈페이지에서 결제한 건 그 사이트 계정 메뉴에서 해지\n- 비슷한 기능 겹치면 하나만 남기기\n- 해지 완료 화면 캡처해 두고 다음 달 내역 한 번 더 확인\n\n무료체험 시작할 땐 해지 알림부터 맞춰 두기!\n\n참고: 카드고릴라, KB국민카드\n사진: Free photo on UkrMedia (CC BY 2.0) / Flickr, 로고 흐림\n\n너네 지금 구독 몇 개 하고 있어?\n\n#구독정리 #정기결제 #새해 #절약 #생활꿀팁 #yozmbom",
+   "slides": [
+    {
+     "type": "cover",
+     "src": "photos/fl-47277994961-calculator-bills-blur.jpg",
+     "credit": "Photo: Free photo on UkrMedia (CC BY 2.0)",
+     "pos": "center center",
+     "lines": [
+      "새해 첫날 할 일",
+      "**안 쓰는 구독 끊기**"
+     ],
+     "dark": true
+    },
+    {
+     "type": "memo",
+     "title": "구독 정리 순서",
+     "date": "2027년 1월 1일 오전 10:12",
+     "items": [
+      "카드 내역에서 **매달 같은 금액** 찾기",
+      "카드사 앱 정기결제 메뉴 보기",
+      "**앱스토어 결제**는 따로 확인",
+      "홈페이지 결제는 그 사이트에서 해지",
+      "겹치는 서비스는 하나만",
+      "해지 화면 캡처 → **다음 달 재확인**"
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "photos/fl-47277994961-calculator-bills-blur.jpg",
+     "credit": "Photo: Free photo on UkrMedia (CC BY 2.0)",
+     "pos": "center center",
+     "note": "무료체험은\n해지 알림부터",
+     "arrow": false,
+     "note2": "아이폰: 설정 → 내 이름 → 구독",
+     "dark": false,
+     "noteTop": 930,
+     "noteLeft": 560,
+     "noteSize": 88
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-2-winter-street-snack-test",
+   "design": "real",
+   "caption": "겨울 길거리 간식 딱 하나만 먹을 수 있다면?\n\n댓글에 번호만 남겨줘 (재미로 보는 거임)\n\n1. 붕어빵 → 팥이냐 슈크림이냐 진심인 사람\n2. 호떡 → 설탕 흘려도 행복한 사람\n3. 군고구마 → 겨울 감성 장인\n4. 어묵 국물 → 일단 몸부터 녹이는 타입\n5. 계란빵 → 든든함이 최고\n6. 다 지나치고 집 감 → 집이 최고 간식\n\n나는 2번.. 컵에 꽂아 주는 거 국룰\n\n같이 사 먹으러 갈 친구 태그해봐\n\n사진: lazy fri13th (CC BY 2.0) / Flickr, 컵 로고 흐림\n\n#겨울간식 #호떡 #붕어빵 #길거리음식 #심리테스트 #yozmbom",
+   "slides": [
+    {
+     "type": "cover",
+     "src": "photos/fl-53691450268-hotteok-cup-blur.jpg",
+     "credit": "Photo: lazy fri13th (CC BY 2.0)",
+     "pos": "25% center",
+     "lines": [
+      "겨울 길거리 간식",
+      "**딱 하나만 고르면?**"
+     ],
+     "note": "컵 호떡 국룰",
+     "noteTop": 1150,
+     "noteLeft": 90,
+     "dark": true
+    },
+    {
+     "type": "memo",
+     "title": "겨울 간식 하나만",
+     "check": false,
+     "date": "2027년 1월 1일 오후 5:40",
+     "items": [
+      "1. 붕어빵",
+      "2. 호떡",
+      "3. 군고구마",
+      "4. 어묵 국물",
+      "5. 계란빵",
+      "6. 다 지나치고 집 감"
+     ],
+     "foot": "댓글에 번호만 ㄱㄱ"
+    },
+    {
+     "type": "memo",
+     "title": "번호별 결과 (재미로 봐)",
+     "check": false,
+     "date": "2027년 1월 1일 오후 5:43",
+     "items": [
+      "1 → 팥이냐 슈크림이냐 **진심**인 사람",
+      "2 → 설탕 흘려도 행복한 사람",
+      "3 → 겨울 감성 장인",
+      "4 → 일단 몸부터 녹이는 타입",
+      "5 → 든든함이 최고",
+      "6 → **집이 최고** 간식"
+     ]
+    }
+   ]
+  }
+ ]
+}
