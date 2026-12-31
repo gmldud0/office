@@ -34,3 +34,5 @@
 - fl-32141003485-resolutions-note.jpg — "New Year's Resolutions" by freestocks.org, CC0 1.0, https://www.flickr.com/photos/135396164@N05/32141003485
 - fl-47277994961-calculator-bills-blur.jpg — "payment of bills" by Free photo on UkrMedia, CC BY 2.0, https://www.flickr.com/photos/163761299@N02/47277994961 (브랜드 글씨·로고 흐림)
 - fl-53691450268-hotteok-cup-blur.jpg — "hotteok mania" by lazy fri13th, CC BY 2.0, https://www.flickr.com/photos/73479994@N00/53691450268 (컵 로고 흐림)
+- fl-47090184431-washer-drum-blur.jpg — "Washing Machine Details" by Dejan Krsmanovic, CC BY 2.0, https://www.flickr.com/photos/155403590@N07/47090184431 (옷 라벨 글씨 흐림)
+- fl-33811425215-coffee-in-bed.jpg — "Coffee in bed" by freestocks.org, CC0 1.0, https://www.flickr.com/photos/135396164@N05/33811425215

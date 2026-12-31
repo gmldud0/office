@@ -1,0 +1,31 @@
+{
+ "brand": {"name": "Yozmbom", "handle": "yozmbom", "topic": "2030 생활 꿀팁", "cta": "팔로우하면 매일 2개씩 받아 봐요"},
+ "posts": [
+  {
+   "id": "2027-01-02-1-padding-washing",
+   "design": "real",
+   "caption": "패딩 한 철 내내 입었더니 소매랑 목 쪽 꼬질꼬질.. 세탁소 가기 전에 찾아봄\n\n집에서 빨기 전 메모👇\n- 제일 먼저 라벨 확인! '드라이 전용'·'물세탁 불가'면 세탁소로\n- 세제는 중성세제(울·다운용)로\n- 물은 뜨거운 물 말고 미지근하게\n- 지퍼 잠그고 뒤집어서 세탁망에, 울 코스나 패딩 코스\n- 탈수는 짧게 (오래 돌리면 솜 뭉침)\n- 말릴 땐 중간중간 두드려서 솜 풀어 주기\n\n비싼 구스다운이면 그냥 세탁소가 마음 편함!\n\n참고: 위키트리, 오늘의집\n사진: Dejan Krsmanovic (CC BY 2.0) / Flickr, 라벨 흐림\n\n너네 패딩 몇 번 입고 빨아?\n\n#패딩세탁 #패딩빨래 #겨울옷관리 #세탁꿀팁 #생활꿀팁 #yozmbom",
+   "slides": [
+    {"type": "cover", "src": "photos/fl-47090184431-washer-drum-blur.jpg", "credit": "Photo: Dejan Krsmanovic (CC BY 2.0)", "pos": "center center",
+     "lines": ["패딩 빨기 전에", "**라벨부터 봐**"], "note": "소매 꼬질꼬질..", "noteTop": 1160, "noteLeft": 90, "dark": true},
+    {"type": "memo", "title": "패딩 집에서 빨기", "date": "2027년 1월 2일 오전 10:05",
+     "items": ["**라벨 확인** (드라이 전용이면 세탁소)", "세제는 **중성세제**", "물은 미지근하게", "지퍼 잠그고 뒤집어서 세탁망에", "탈수는 **짧게**", "말릴 때 두드려서 솜 풀기"]},
+    {"type": "photo", "src": "photos/fl-47090184431-washer-drum-blur.jpg", "credit": "Photo: Dejan Krsmanovic (CC BY 2.0)", "pos": "center center",
+     "note": "탈수 오래 하면\n솜 뭉침", "arrow": false, "note2": "비싼 구스다운은 세탁소가 마음 편함", "dark": true}
+   ]
+  },
+  {
+   "id": "2027-01-02-2-first-weekend-test",
+   "design": "real",
+   "caption": "새해 첫 주말 너는 어떻게 보낼 거야?\n\n댓글에 번호만 남겨줘 (재미로 보는 거임)\n\n1. 침대에서 안 나옴 → 충전이 곧 계획\n2. 아침부터 운동 → 새해 버프 받은 사람\n3. 대청소 → 새 마음은 새 방에서\n4. 친구 만나기 → 사람이 곧 에너지\n5. 다이어리 꾸미기 → 계획 세우는 게 취미\n6. 밀린 드라마 정주행 → 주말은 원래 이러라고 있는 거\n\n나는 1번.. 커피만 침대로 가져옴\n\n같은 번호일 것 같은 친구 태그해봐\n\n사진: freestocks.org (CC0) / Flickr\n\n#새해첫주말 #주말 #집콕 #심리테스트 #2027 #yozmbom",
+   "slides": [
+    {"type": "cover", "src": "photos/fl-33811425215-coffee-in-bed.jpg", "credit": "Photo: freestocks.org (CC0)", "pos": "center center",
+     "lines": ["새해 첫 주말", "**너는 뭐 해?**"], "note": "이불 밖은 아직..", "noteTop": 1160, "noteLeft": 90, "dark": true},
+    {"type": "memo", "title": "새해 첫 주말", "check": false, "date": "2027년 1월 2일 오후 5:35",
+     "items": ["1. 침대에서 안 나옴", "2. 아침부터 운동", "3. 대청소", "4. 친구 만나기", "5. 다이어리 꾸미기", "6. 밀린 드라마 정주행"], "foot": "댓글에 번호만 ㄱㄱ"},
+    {"type": "memo", "title": "번호별 결과 (재미로 봐)", "check": false, "date": "2027년 1월 2일 오후 5:38",
+     "items": ["1 → **충전**이 곧 계획", "2 → 새해 버프 받은 사람", "3 → 새 마음은 새 방에서", "4 → 사람이 곧 에너지", "5 → 계획 세우는 게 취미", "6 → 주말은 **원래 이러라고** 있는 거"]}
+   ]
+  }
+ ]
+}
